@@ -369,3 +369,126 @@ h2 { font-size: clamp(32px, 3.3vw, 46px); line-height: 1.4;
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* 브랜드 심벌, 색상과 섹션 위계를 맞춘 메인 화면 스타일. */
+:root { --gutter: 64px; --radius: 28px; }
+html { scroll-padding-top: 108px; }
+.site-header { min-height: 88px; padding-block: 18px; background: rgb(245 247 250 / 97%); }
+.wordmark { align-items: center; gap: 11px; font-size: 31px; letter-spacing: -1.7px; }
+.wordmark-icon { width: 36px; height: 36px; flex: none; }
+.wordmark-name { display: inline-flex; align-items: baseline; }
+.brand-dot { background: var(--lime); width: 7px; height: 7px; margin-left: 3px; }
+.site-navigation { gap: 32px; }
+.hero { padding-top: 27px; }
+.hero-topline .eyebrow { gap: 9px; }
+.hero-topline .status-dot { width: 7px; height: 7px; border-radius: 1px; }
+.hero-note { font-size: 12px; }
+.hero-grid { grid-template-columns: 1fr 1.06fr; gap: 48px; padding-block: 28px 24px; }
+.hero h1 { font-size: clamp(62px, 5.7vw, 82px); font-weight: 800; line-height: 1.25; letter-spacing: -.055em; }
+.hero-square { display: inline-block; width: 18px; height: 18px; border-radius: 3px; background: var(--lime); margin-left: 18px; vertical-align: .07em; }
+.hero-description { font-size: 16px; line-height: 1.9; margin-top: 27px; }
+.hero-actions { margin-top: 28px; }
+.hero .button { margin-top: 0; }
+.button { border-radius: 14px; min-height: 54px; padding: 15px 21px; gap: 33px; }
+.button-primary { background: var(--blue); color: white; border-color: var(--blue); }
+.button-primary:hover { background: #294bb7; border-color: #294bb7; }
+.hero-art { aspect-ratio: 1.19; }
+.hero-art::before { content: none; }
+.brand-story-art { width: 100%; height: 100%; }
+.art-caption { bottom: 1px; left: 48px; right: 24px; font-size: 10px; }
+.hero-bottom { padding: 20px 0 23px; font-size: 12px; }
+.hero-bottom > span { max-width: none; }
+.brand-strip { border-color: #b6d955; padding-block: 14px; gap: 20px; font-size: 15px; }
+.strip-spark { font-size: 18px; }
+.section-space { padding-block: 100px; }
+.section-heading { margin-bottom: 40px; }
+.section-heading .eyebrow, .trust-copy > .eyebrow { font-size: 11px; }
+.section-number { display: inline-flex; justify-content: center; align-items: center; min-width: 27px; height: 27px; border: 1px solid #c6d3ee; background: #eaf0fd; border-radius: 8px; font-size: 10px; margin-right: 4px; letter-spacing: 0; }
+h2 { font-size: clamp(35px, 3.5vw, 50px); line-height: 1.45; font-weight: 800; letter-spacing: -.045em; }
+.philosophy-grid { grid-template-columns: 1fr 1fr; gap: 78px; align-items: start; }
+.philosophy-copy p { max-width: 440px; font-size: 15px; margin-top: 23px; line-height: 1.95; }
+.philosophy-copy .intro-text { font-size: 18px; margin-top: 28px; line-height: 1.9; }
+.moment-illustration { aspect-ratio: 1.4; border: 0; border-radius: 28px; }
+.philosophy-figure figcaption { font-size: 12px; margin-top: 16px; }
+.caption-dot { border-radius: 1px; width: 6px; height: 6px; }
+.experience { background: #202b3a; }
+.experience .section-number { border-color: #5b6b50; background: transparent; color: var(--lime); }
+.experience .status-dot { border-radius: 1px; }
+.experience-heading { margin-bottom: 34px; }
+.experience-heading h2 { font-size: 44px; }
+.experience-intro > p { font-size: 14px; line-height: 1.95; }
+.experience-controls { gap: 12px; margin-top: 20px; }
+.experience-controls button { border-radius: 12px; min-height: 46px; padding-inline: 16px; }
+.experience-controls button[aria-pressed='true'] { color: var(--ink); background: var(--lime); border-color: var(--lime); }
+.experience-surface { background: #26344b; border-color: #53627b; height: 370px; border-radius: 24px; }
+.surface-prompt { top: 31%; }
+.experience-surface.has-moments .surface-prompt { opacity: 0; }
+.surface-corner { font-size: 10px; letter-spacing: .05em; }
+.experience-caption { margin-top: 18px; font-size: 12px; }
+.principles-grid { gap: 28px; margin-top: 48px; }
+.principle { padding-top: 24px; border-color: #c7d0dc; }
+.principle-top { margin-bottom: 20px; }
+.principle-top > span { font-size: 10px; }
+.principle svg { width: 57px; height: 57px; padding: 10px; border-radius: 16px; background: #e9eff9; stroke-width: 2.7; }
+.principle h3 { font-size: 21px; font-weight: 800; }
+.principle p { font-size: 14px; line-height: 1.95; margin-top: 14px; }
+.trust { padding-bottom: 100px; }
+.trust-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 78px; align-items: center; }
+.trust-copy { padding: 0; }
+.trust-copy h2 { font-size: clamp(35px, 3.5vw, 50px); margin-top: 40px; }
+.trust-copy > p:not(.eyebrow) { font-size: 15px; line-height: 1.95; margin-top: 23px; text-wrap: initial; }
+.trust-promises { margin-top: 28px; }
+.trust-promises li { font-size: 14px; line-height: 1.9; padding-block: 16px; border-color: #c7d0dc; text-wrap: initial; }
+.trust-promises li > .promise-square { display: inline-block; width: 7px; height: 7px; border-radius: 1px; background: var(--blue); flex: none; }
+.trust-visual { padding: 0; }
+.trust-illustration { max-width: 390px; }
+.trust-caption { font-size: 10px; letter-spacing: .06em; }
+.site-footer { padding-block: 37px 31px; }
+.footer-statement { font-weight: 700; font-size: clamp(29px, 3.5vw, 50px); line-height: 1.55; padding-block: 43px 54px; }
+.footer-statement > span { text-decoration-color: var(--blue); text-decoration-thickness: 4px; text-underline-offset: 10px; }
+.footer-wordmark { font-size: clamp(68px, 9vw, 130px); }
+.footer-bottom > div { font-size: 12px; }
+@media (max-width: 1100px) {
+ :root { --gutter: 36px; }
+ .site-navigation { gap: 20px; }.site-navigation a { font-size: 13px; }
+ .hero-grid { gap: 26px; }.hero h1 { font-size: clamp(50px, 6vw, 66px); }
+ .hero-description { font-size: 15px; }
+ .philosophy-grid { gap: 42px; }.principles-grid { gap: 36px; }
+ .trust-grid { gap: 42px; }
+}
+@media (max-width: 760px) {
+ :root { --gutter: 24px; }
+ html { scroll-padding-top: 88px; }
+ .site-header { min-height: 76px; padding-block: 14px; }
+ .wordmark { gap: 9px; font-size: 27px; }.wordmark-icon { width: 32px; height: 32px; }
+ .site-navigation { gap: 0; }.site-navigation a { font-size: 14px; }
+ .hero { padding-top: 24px; }.hero-grid { grid-template-columns: 1fr; gap: 16px; padding-block: 30px 16px; }
+ .hero h1 { font-size: clamp(46px, 11.6vw, 76px); line-height: 1.28; }
+ .hero-square { width: 13px; height: 13px; border-radius: 2px; margin-left: 13px; }
+ .hero-description { margin-top: 22px; font-size: 14px; line-height: 1.95; }
+ .hero-actions { margin-top: 23px; }.button { min-height: 50px; padding: 14px 17px; font-size: 13px; gap: 24px; border-radius: 12px; }
+ .hero-art { max-width: 420px; aspect-ratio: 1.24; }.art-caption { left: 23px; right: 12px; font-size: 9px; }
+ .hero-bottom { gap: 12px; padding-block: 17px 20px; font-size: 11px; }
+ .brand-strip { padding: 16px 24px; font-size: 11px; gap: 10px 20px; }
+ .section-space { padding-block: 63px; }.section-heading { margin-bottom: 32px; }.section-heading .eyebrow, .trust-copy > .eyebrow { font-size: 10px; gap: 8px; }
+ .section-number { min-width: 24px; height: 24px; font-size: 9px; border-radius: 7px; margin-right: 3px; }
+ h2 { font-size: 34px; line-height: 1.45; }.philosophy-grid { grid-template-columns: 1fr; gap: 30px; }
+ .philosophy-copy .intro-text { font-size: 17px; margin-top: 25px; }.philosophy-copy p { font-size: 14px; line-height: 1.95; margin-top: 22px; }
+ .moment-illustration { border-radius: 22px; }.philosophy-figure figcaption { font-size: 11px; margin-top: 13px; }
+ .experience-heading h2 { font-size: 34px; }.experience-heading { gap: 23px; margin-bottom: 25px; }.experience-intro > p { font-size: 13px; }
+ .experience-controls { margin-top: 18px; gap: 10px; }.experience-controls button { border-radius: 11px; font-size: 12px; min-height: 46px; padding-inline: 13px; }
+ .experience-surface { height: 300px; border-radius: 20px; }.surface-prompt { font-size: 13px; }.surface-corner { font-size: 9px; left: 18px; }.experience-caption { font-size: 11px; margin-top: 15px; }
+ .principles-heading { gap: 21px; }.principles-grid { gap: 31px 22px; margin-top: 32px; }
+ .principle { padding-top: 22px; }.principle-top { margin-bottom: 14px; }.principle svg { width: 50px; height: 50px; border-radius: 14px; padding: 9px; }
+ .principle h3 { font-size: 20px; }.principle p { font-size: 13px; line-height: 1.95; }
+ .trust { padding-bottom: 63px; }.trust-grid { grid-template-columns: 1fr; gap: 24px; }.trust-copy h2 { font-size: 34px; margin-top: 32px; }
+ .trust-copy > p:not(.eyebrow) { font-size: 14px; }.trust-promises { margin-top: 25px; }.trust-promises li { font-size: 13px; gap: 12px; padding-block: 15px; }
+ .trust-illustration { max-width: 300px; }.trust-caption { font-size: 9px; }
+ .site-footer { padding-block: 30px 28px; }.footer-statement { font-size: 28px; padding-block: 34px 34px; line-height: 1.6; }.footer-statement > span { text-decoration-thickness: 3px; text-underline-offset: 8px; }
+ .footer-wordmark { font-size: clamp(65px, 20vw, 125px); }
+}
+@media (max-width: 480px) {
+ .principle { grid-template-columns: 50px minmax(0,1fr); column-gap: 18px; row-gap: 9px; }
+ .principle-top { margin-bottom: 0; }.principle p { margin-top: 0; }
+}
+@media (max-width: 360px) { :root { --gutter: 20px; } }

@@ -25,7 +25,8 @@
   <a class="skip-link" href="#main">본문 바로가기</a>
   <header class="site-header">
     <a class="wordmark" href="#top" aria-label="Bixtory 처음으로">
-      bixtory<span class="brand-dot" aria-hidden="true"></span>
+      <img class="wordmark-icon" src="./assets/favicon.svg" alt="" width="36" height="36">
+      <span class="wordmark-name">bixtory<span class="brand-dot" aria-hidden="true"></span></span>
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false"
       aria-controls="site-navigation">
@@ -36,9 +37,6 @@
       <a href="#philosophy">우리의 생각</a>
       <a href="#principles">선택의 기준</a>
       <a href="#trust">지키는 약속</a>
-      <a class="nav-experience" href="#experience">
-        직접 느껴보기 <span aria-hidden="true">↗</span>
-      </a>
     </nav>
   </header>
   <main id="main">
@@ -49,39 +47,44 @@
       </div>
       <div class="hero-grid">
         <div class="hero-copy">
-          <h1 id="hero-title">시간이 쌓이는<br><span>기술.</span><svg
-            class="hero-spark" viewBox="0 0 100 100" aria-hidden="true">
-            <path d="M50 0 57 34 85 15 66 43 100 50 66 57 85 85
-              57 66 50 100 43 66 15 85 34 57 0 50 34 43 15 15 43 34Z"/>
-          </svg></h1>
+          <h1 id="hero-title">시간이 쌓이는<br><span>기술.</span><span class="hero-square" aria-hidden="true"></span></h1>
           <p class="hero-description">
             디지털 위에 사람의 일상이 자연스럽게 쌓여,<br class="desktop-break">
             시간이 지나서 의미가 커지는 브랜드.
           </p>
-          <a class="button button-dark" href="#philosophy">
-            Bixtory 알아보기 <span aria-hidden="true">↗</span>
-          </a>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#experience">직접 느껴보기 <span aria-hidden="true">↓</span></a>
+          </div>
         </div>
-        <div class="hero-art" aria-label="작은 순간이 모여 쌓이는 이야기">
-          <div class="story-stack" aria-hidden="true">
-            <div class="stack-sheet sheet-back"></div>
-            <div class="stack-sheet sheet-middle"></div>
-            <div class="stack-sheet sheet-front">
-              <span class="sheet-label">EVERYDAY BECOMES</span>
-              <span class="sheet-story">your<br>story<span>↗</span></span>
-              <span class="sheet-bottom">한 장면씩, 나답게.</span>
-            </div>
-          </div>
-          <span class="art-sticker">쌓일수록,<br>나다워져.</span>
-          <div class="art-caption">
-            <span>SMALL MOMENTS. BIG STORY.</span>
-            <span aria-hidden="true">01 — ∞</span>
-          </div>
+        <div class="hero-art">
+          <svg class="brand-story-art" xmlns="http://www.w3.org/2000/svg" viewBox="0 24 640 516" role="img" aria-labelledby="title">
+  <title id="title">파랑 b 심벌과 작은 장면이 겹쳐 쌓이는 이야기</title>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#355bd7" stroke-opacity=".07"/></pattern>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="20" stdDeviation="16" flood-color="#1f2933" flood-opacity=".12"/></filter>
+  </defs>
+  <ellipse cx="322" cy="277" rx="277" ry="221" fill="#e9eef7" transform="rotate(-12 322 277)"/>
+  <ellipse cx="322" cy="277" rx="277" ry="221" fill="url(#grid)" transform="rotate(-12 322 277)"/>
+  <g transform="rotate(12 367 246)"><rect x="235" y="91" width="272" height="332" rx="27" fill="#d1f568" stroke="#1f2933" stroke-width="2"/><path d="M264 125h70m-70 15h44" stroke="#355bd7" stroke-width="3" stroke-linecap="round"/></g>
+  <g transform="rotate(-2 302 249)"><rect x="151" y="89" width="303" height="340" rx="27" fill="#fff" stroke="#1f2933" stroke-width="2"/></g>
+  <g transform="rotate(-9 295 275)" filter="url(#shadow)">
+    <svg x="144" y="123" width="302" height="302" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="14" fill="#355bd7"/>
+      <path d="M19 13v35m0-12a12 12 0 1 1 12 12H19" fill="none" stroke="#f5f7fa" stroke-width="8" stroke-linecap="round"/>
+      <path d="M46 46h8v8h-8z" fill="#d1f568"/>
+    </svg>
+  </g>
+  <g transform="rotate(5 473 397)"><rect x="388" y="350" width="171" height="96" rx="22" fill="#f5f7fa" stroke="#1f2933" stroke-width="2"/><rect x="407" y="371" width="9" height="9" rx="1" fill="#355bd7"/><text x="429" y="381" fill="#1f2933" font-family="Inter, Noto Sans KR, Malgun Gothic, sans-serif" font-size="17" font-weight="700">한 장면씩,</text><text x="429" y="409" fill="#1f2933" font-family="Inter, Noto Sans KR, Malgun Gothic, sans-serif" font-size="17" font-weight="700">나답게.</text></g>
+  <g fill="none" stroke="#355bd7" stroke-width="2.5" stroke-linecap="round"><path d="M91 346v24h24"/><path d="M491 85h24v24"/></g>
+  <rect x="102" y="143" width="12" height="12" rx="2" fill="#d1f568"/>
+  <circle cx="535" cy="294" r="5" fill="#355bd7"/>
+</svg>
+
+          <div class="art-caption"><span>SMALL MOMENTS. BIG STORY.</span><span aria-hidden="true">01 — ∞</span></div>
         </div>
       </div>
       <div class="hero-bottom">
         <span>기록하려 애쓰지 않아도, 이야기는 남으니까.</span>
-        <a href="#philosophy">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a>
       </div>
     </section>
     <div class="brand-strip" aria-hidden="true">
@@ -99,67 +102,23 @@
       <div class="philosophy-grid">
         <div class="philosophy-copy">
           <h2 id="philosophy-title">매일의 선택이,<br>나라는 <span>이야기로.</span></h2>
-          <p class="intro-text">사람은 스토리를 쓰지 않습니다.<br>매일 선택하며 살아갑니다.</p>
-          <p>하루는 작지만, 시간은 거짓말하지 않습니다.
-            Bixtory는 지금의 행동이 아니라,
-            시간이 지나서 드러나는 의미를 믿습니다.</p>
-          <p>의식하지 않아도 쌓이는 역사.<br>그것이 Bixtory입니다.</p>
+          <p class="intro-text">매일 고르는 것에는<br>각자의 취향과 생각이 담겨 있습니다.</p>
+          <p>작은 선택들이 쌓여 각자의 이야기가 됩니다.</p>
         </div>
         <figure class="philosophy-figure">
-          <svg class="moment-illustration" viewBox="28 45 544 372"
-            role="img" aria-labelledby="moments-art-title">
-            <title id="moments-art-title">서로 다른 작은 장면이 모여 만드는 이야기</title>
-            <defs>
-              <pattern id="moments-grid" width="30" height="30"
-                patternUnits="userSpaceOnUse">
-                <path d="M30 0H0V30" fill="none"
-                  stroke="#355bd7" stroke-opacity=".09"/>
-              </pattern>
-            </defs>
-            <rect width="600" height="500" fill="#e9eef6"/>
-            <rect width="600" height="500" fill="url(#moments-grid)"/>
-            <path d="M125 147H470V313H165" fill="none" stroke="#355bd7"
-              stroke-width="1.5" stroke-dasharray="4 7" stroke-opacity=".5"/>
-            <g transform="rotate(-8 127 149)">
-              <rect x="61" y="83" width="132" height="132" rx="12"
-                fill="#f5f7fa" stroke="#1f2933" stroke-width="1.5"/>
-              <circle cx="122" cy="149" r="39" fill="#355bd7"/>
-              <circle cx="148" cy="149" r="26" fill="#d1f568"/>
-            </g>
-            <g transform="rotate(5 298 142)">
-              <rect x="232" y="76" width="132" height="132" rx="12"
-                fill="#d1f568" stroke="#1f2933" stroke-width="1.5"/>
-              <path d="M254 110c0 49 88 49 88 0M254 129c0 49 88 49 88 0
-                M254 148c0 49 88 49 88 0" fill="none" stroke="#355bd7"
-                stroke-width="2"/>
-            </g>
-            <g transform="rotate(10 470 158)">
-              <rect x="404" y="92" width="132" height="132" rx="12"
-                fill="#355bd7" stroke="#1f2933" stroke-width="1.5"/>
-              <path d="M470 117v82m-41-41h82m-70-29 58 58m0-58-58 58"
-                fill="none" stroke="#d1f568" stroke-width="5"/>
-            </g>
-            <g transform="rotate(6 165 321)">
-              <rect x="91" y="255" width="148" height="132" rx="12"
-                fill="#1f2933"/>
-              <path d="M117 284h96m-96 24h75m-75 24h96m-96 24h55"
-                fill="none" stroke="#f5f7fa" stroke-width="3"/>
-              <circle cx="210" cy="356" r="9" fill="#d1f568"/>
-            </g>
-            <g transform="rotate(-6 350 318)">
-              <rect x="270" y="252" width="160" height="132" rx="12"
-                fill="#f5f7fa" stroke="#1f2933" stroke-width="1.5"/>
-              <g fill="none" stroke="#355bd7" stroke-width="2">
-                <circle cx="350" cy="318" r="43"/>
-                <circle cx="350" cy="318" r="30"/>
-                <circle cx="350" cy="318" r="17"/>
-              </g>
-              <circle cx="350" cy="318" r="5" fill="#d1f568"/>
-            </g>
-            <circle cx="503" cy="322" r="43" fill="#d1f568"/>
-            <path d="m486 339 34-34m-28 0h28v28" fill="none"
-              stroke="#1f2933" stroke-width="2.5"/>
-          </svg>
+          <svg class="moment-illustration" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" role="img" aria-labelledby="moments-art-title">
+  <title id="moments-art-title">작은 장면이 서로 이어져 만드는 나의 이야기</title>
+  <defs><pattern id="moments-grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#355bd7" stroke-opacity=".07"/></pattern></defs>
+  <rect width="560" height="400" rx="28" fill="#e9eef7"/>
+  <rect width="560" height="400" rx="28" fill="url(#moments-grid)"/>
+  <path d="M92 257C130 120 373 89 474 214" fill="none" stroke="#355bd7" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round"/>
+  <g transform="rotate(-10 126 231)"><rect x="52" y="146" width="148" height="170" rx="22" fill="#f5f7fa" stroke="#1f2933" stroke-width="2"/><circle cx="115" cy="215" r="37" fill="#355bd7"/><circle cx="142" cy="215" r="25" fill="#d1f568"/><path d="M77 279h61" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/></g>
+  <g transform="rotate(3 285 194)"><rect x="201" y="86" width="168" height="214" rx="24" fill="#355bd7" stroke="#1f2933" stroke-width="2"/><g fill="none" stroke="#d1f568" stroke-width="2.7"><circle cx="285" cy="184" r="49"/><circle cx="285" cy="184" r="32"/><circle cx="285" cy="184" r="15"/></g><path d="M231 261h68" stroke="#f5f7fa" stroke-width="3" stroke-linecap="round"/></g>
+  <g transform="rotate(11 433 246)"><rect x="363" y="164" width="142" height="165" rx="22" fill="#d1f568" stroke="#1f2933" stroke-width="2"/><g fill="none" stroke="#355bd7" stroke-width="4" stroke-linecap="round"><path d="M434 198v72m-36-36h72m-62-26 52 52m0-52-52 52"/></g><path d="M388 301h45" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/></g>
+  <rect x="445" y="102" width="12" height="12" rx="2" fill="#355bd7"/>
+  <circle cx="102" cy="101" r="6" fill="#d1f568"/>
+</svg>
+
           <figcaption>
             <span class="caption-dot" aria-hidden="true"></span>
             <span>작은 순간도, 쌓이면 달라지니까.</span>
@@ -178,8 +137,7 @@
         <div class="experience-heading">
           <h2 id="experience-title">흔적은,<br><span>자연스럽게.</span></h2>
           <div class="experience-intro">
-            <p>기록하려 애쓰지 않아도 괜찮아요.<br>
-              움직임이 쌓여, 하나의 장면이 됩니다.</p>
+            <p>움직임이 쌓여 하나의 장면이 됩니다.</p>
             <div class="experience-controls">
               <button id="motion-toggle" type="button" aria-pressed="false">
                 움직임 멈추기 <span aria-hidden="true">Ⅱ</span>
@@ -214,11 +172,9 @@
       aria-labelledby="principles-title">
       <div class="section-heading">
         <p class="eyebrow"><span class="section-number">03</span> OUR PRINCIPLES</p>
-        <span class="section-aside">더 많이보다, 더 의미 있게</span>
       </div>
       <div class="principles-heading">
         <h2 id="principles-title">오래 남을 것을<br>선택합니다<span class="title-dot">.</span></h2>
-        <p>지금 좋아 보이는 것보다,<br>시간이 지난 뒤 더 의미가 커지는 것.</p>
       </div>
       <div class="principles-grid">
         <article class="principle">
@@ -229,8 +185,7 @@
             </svg>
           </div>
           <h3>자연스러움</h3>
-          <p>일상 속에서 자연스럽게 사용되는가?
-            사용자를 기록 행위로 억지로 끌어들이지 않습니다.</p>
+          <p>평소의 행동 안에서 자연스럽게 쓸 수 있는 기술을 만듭니다.</p>
         </article>
         <article class="principle">
           <div class="principle-top"><span>02 / TIME</span>
@@ -241,8 +196,7 @@
             </svg>
           </div>
           <h3>시간의 가치</h3>
-          <p>지금 좋아 보이는 것보다,
-            시간이 지난 뒤 더 의미가 커지는 것을 선택합니다.</p>
+          <p>시간이 지난 뒤에도 의미가 남는 것을 선택합니다.</p>
         </article>
         <article class="principle">
           <div class="principle-top"><span>03 / QUIET</span>
@@ -250,9 +204,8 @@
               <circle cx="32" cy="32" r="23"/><path d="M21 32h22"/>
             </svg>
           </div>
-          <h3>비개입</h3>
-          <p>사람의 맥락과 시간을 훼손하지 않습니다.
-            설명하지 않아도 남고, 의식하지 않아도 쌓입니다.</p>
+          <h3>일상의 흐름</h3>
+          <p>하던 일에 집중할 수 있도록 불필요한 개입을 줄입니다.</p>
         </article>
         <article class="principle">
           <div class="principle-top"><span>04 / MOMENTS</span>
@@ -261,51 +214,40 @@
               <circle cx="32" cy="32" r="9"/>
             </svg>
           </div>
-          <h3>서사 대신 장면</h3>
-          <p>만들어진 세계관이 아닌,
-            사용자의 경험의 흐름이 곧 브랜드의 역사가 됩니다.</p>
+          <h3>실제 경험</h3>
+          <p>사용자가 실제로 겪은 순간을 중요하게 생각합니다.</p>
         </article>
       </div>
     </section>
 
     <section class="trust section-wrap" id="trust" aria-labelledby="trust-title">
-      <div class="trust-panel">
+      <div class="trust-grid">
         <div class="trust-copy">
           <p class="eyebrow"><span class="section-number">04</span> BUILT ON TRUST</p>
           <h2 id="trust-title">기술은 투명하게.<br>경험은 조용하게.</h2>
-          <p>Bixtory의 경험이 조용할 수 있는 이유는
-            신뢰가 전제되어 있기 때문입니다.</p>
+          <p>사용자의 데이터를 다루는 기준입니다.</p>
           <ul class="trust-promises">
-            <li><span aria-hidden="true">↗</span> 우리는 사용자를 감시하지 않습니다.</li>
-            <li><span aria-hidden="true">↗</span>
+            <li><span class="promise-square" aria-hidden="true"></span> 우리는 사용자를 감시하지 않습니다.</li>
+            <li><span class="promise-square" aria-hidden="true"></span>
               데이터는 사용자의 ‘시간’에 속합니다.</li>
-            <li><span aria-hidden="true">↗</span>
+            <li><span class="promise-square" aria-hidden="true"></span>
               수집은 최소화하고, 보존과 해석의 책임을 집니다.</li>
           </ul>
         </div>
         <div class="trust-visual">
-          <svg class="trust-illustration" viewBox="40 50 420 420"
+          <svg class="trust-illustration" viewBox="40 70 420 400"
             role="img" aria-labelledby="trust-art-title">
             <title id="trust-art-title">사용자의 시간을 지키는 약속</title>
-            <defs>
-              <pattern id="trust-grid" width="36" height="36"
-                patternUnits="userSpaceOnUse">
-                <path d="M36 0H0V36" fill="none"
-                  stroke="#355bd7" stroke-opacity=".08"/>
-              </pattern>
-            </defs>
-            <rect width="500" height="540" fill="#e7edf4"/>
-            <rect width="500" height="540" fill="url(#trust-grid)"/>
             <circle cx="250" cy="263" r="172" fill="none"
               stroke="#355bd7" stroke-opacity=".2"/>
             <circle cx="250" cy="263" r="132" fill="#d1f568"/>
             <g transform="rotate(10 272 273)">
-              <rect x="166" y="132" width="216" height="282" rx="10"
-                fill="#b7cbf1" stroke="#1f2933" stroke-width="1.5"/>
+              <rect x="166" y="132" width="216" height="282" rx="18"
+                fill="#b7cbf1" stroke="#1f2933" stroke-width="2"/>
             </g>
             <g transform="rotate(-9 238 255)">
-              <rect x="128" y="104" width="220" height="300" rx="10"
-                fill="#f5f7fa" stroke="#1f2933" stroke-width="1.5"/>
+              <rect x="128" y="104" width="220" height="300" rx="18"
+                fill="#f5f7fa" stroke="#1f2933" stroke-width="2"/>
               <path d="M153 134h68m-68 10h42" stroke="#52606d"
                 stroke-width="2"/>
               <circle cx="322" cy="138" r="6" fill="#355bd7"/>

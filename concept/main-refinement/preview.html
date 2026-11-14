@@ -1,0 +1,1027 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fa">
+  <meta name="description"
+    content="디지털 위에 사람의 일상이 자연스럽게 쌓여, 시간이 지나서 의미가 커지는 브랜드. Bixtory.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bixtory — 시간이 쌓이는 기술">
+  <meta property="og:description"
+    content="작은 일상이 쌓여, 당신만의 큰 이야기가 되도록.">
+  <meta property="og:url" content="https://bixtory.com/">
+  <title>Bixtory — 현재 스타일 개선 시안</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMzNTViZDciLz4KICA8cGF0aCBkPSJNMTkgMTN2MzVtMC0xMmExMiAxMiAwIDEgMSAxMiAxMkgxOSIKICAgIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y1ZjdmYSIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNNDYgNDZoOHY4aC04eiIgZmlsbD0iI2QxZjU2OCIvPgo8L3N2Zz4K">
+  <link rel="canonical" href="https://bixtory.com/">
+  <style>
+:root {
+  --paper: #f5f7fa;
+  --ink: #1f2933;
+  --muted: #52606d;
+  --line: #dce1e6;
+  --lime: #d1f568;
+  --blue: #355bd7;
+  --radius: 24px;
+  --gutter: 64px;
+  font-family: Inter, "Noto Sans KR", "Malgun Gothic", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+body { margin: 0; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { font: inherit; }
+a { color: inherit; text-decoration: none; }
+button, a { touch-action: manipulation; }
+button { cursor: pointer; }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3, p { word-break: keep-all; overflow-wrap: anywhere; }
+p { text-wrap: pretty; }
+::selection { background: var(--lime); color: var(--ink); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 5px; }
+[hidden] { display: none !important; }
+.section-wrap { max-width: 1440px; margin-inline: auto;
+  padding-inline: var(--gutter); }
+.skip-link {
+  position: fixed; top: 12px; left: 12px; z-index: 100;
+  padding: 14px 20px; background: var(--ink); color: white;
+  transform: translateY(-160%);
+}
+.skip-link:focus { transform: translateY(0); }
+.site-header {
+  position: sticky; top: 0; z-index: 20;
+  min-height: 80px;
+  padding: 16px max(var(--gutter), calc((100vw - 1312px) / 2));
+  display: flex; justify-content: space-between; align-items: center;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.wordmark {
+  display: inline-flex; align-items: baseline;
+  font-size: 34px; font-weight: 800; letter-spacing: -1.8px;
+}
+.brand-dot { width: 8px; height: 8px; background: var(--blue); margin-left: 3px; }
+.site-navigation { display: flex; align-items: center; gap: 34px; }
+.site-navigation a { font-size: 14px; font-weight: 600; }
+.site-navigation a:hover { color: var(--blue); }
+.site-navigation .nav-experience {
+  border: 1px solid var(--ink); border-radius: 999px;
+  padding: 12px 19px; display: flex; gap: 25px; align-items: center;
+}
+.nav-experience:hover { background: var(--ink); color: white !important; }
+.menu-toggle { display: none; }
+.hero { padding-top: 30px; }
+.hero-topline, .hero-bottom {
+  display: flex; justify-content: space-between; align-items: center; gap: 24px;
+}
+.eyebrow { display: flex; align-items: center; gap: 9px;
+  font-size: 12px; letter-spacing: .09em; font-weight: 700; }
+.status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--blue); }
+.hero-note { font-size: 12px; color: var(--muted); }
+.hero-grid {
+  display: grid; grid-template-columns: 1.08fr 1fr;
+  align-items: center; gap: 48px; padding-block: 40px 42px;
+}
+.hero h1 {
+  font-size: clamp(58px, 5.6vw, 80px); font-weight: 800;
+  line-height: 1.2; letter-spacing: -.05em; position: relative;
+}
+.hero h1 > span { color: var(--blue); }
+.hero-spark {
+  width: 64px; height: 64px; display: inline-block;
+  fill: var(--lime); margin-left: 20px; vertical-align: baseline;
+  stroke: var(--ink); stroke-width: .8;
+}
+.hero-description {
+  margin-top: 27px; font-size: 17px; line-height: 1.85; color: var(--muted);
+}
+.button {
+  display: inline-flex; align-items: center; justify-content: space-between;
+  min-height: 52px; gap: 38px; padding: 15px 22px;
+  border-radius: 999px; font-size: 14px; font-weight: 600;
+  border: 1px solid transparent; transition: background .18s, color .18s;
+}
+.button-dark { background: var(--ink); color: white; }
+.button-dark:hover { background: var(--blue); }
+.button span { font-size: 21px; line-height: 1; }
+.hero .button { margin-top: 31px; }
+.hero-art {
+  position: relative; min-width: 0; aspect-ratio: 1.24; isolation: isolate;
+}
+.hero-art::before {
+  content: ""; position: absolute; inset: 15px 20px 26px;
+  border: 1px solid #d7e0ed; border-radius: 50%;
+  background: #e9eef6; z-index: -1; transform: rotate(-14deg);
+}
+.story-stack {
+  position: absolute; width: 52%; height: 74%; top: 8%; left: 23%;
+  transform: rotate(-8deg);
+}
+.stack-sheet { position: absolute; inset: 0; border: 1px solid var(--ink); }
+.sheet-back { background: var(--blue); transform: rotate(17deg) translate(18px, 3px); }
+.sheet-middle { background: #fbfcfd; transform: rotate(8deg) translate(7px, 1px); }
+.sheet-front {
+  background: var(--lime); padding: 20px; display: flex; flex-direction: column;
+  box-shadow: 0 18px 30px rgb(31 41 51 / 10%);
+}
+.sheet-label { font-size: clamp(8px, .75vw, 10px); font-weight: 600; letter-spacing: .05em; }
+.sheet-story { margin-top: auto; font-size: clamp(46px, 5.4vw, 76px);
+  line-height: .95; font-weight: 800; letter-spacing: -.07em; position: relative; }
+.sheet-story > span { position: absolute; right: -2px; top: 0; font-weight: 400; }
+.sheet-bottom { margin-top: auto; padding-top: 16px; font-size: 11px; font-weight: 500; }
+.art-sticker {
+  position: absolute; right: 10px; bottom: 38px; padding: 16px 18px;
+  background: var(--ink); color: white; border-radius: 50%;
+  font-size: 13px; font-weight: 600; line-height: 1.6; transform: rotate(9deg);
+}
+.art-caption {
+  position: absolute; bottom: 0; left: 27px; right: 27px;
+  display: flex; justify-content: space-between; gap: 12px;
+  font-size: 9px; letter-spacing: .06em; font-weight: 500; color: var(--muted);
+}
+.hero-bottom { padding: 22px 0 26px; border-top: 1px solid var(--line);
+  color: var(--muted); font-size: 11px; }
+.hero-bottom > span { word-break: keep-all; text-wrap: balance; }
+.hero-bottom a { letter-spacing: .08em; font-size: 10px; }
+.hero-bottom a span { margin-left: 20px; font-size: 18px; }
+.brand-strip {
+  display: flex; justify-content: space-around; align-items: center; gap: 30px;
+  background: var(--lime); border-block: 1px solid var(--ink);
+  padding: 14px 30px; overflow: hidden; white-space: nowrap;
+  font-size: clamp(13px, 1.45vw, 19px); letter-spacing: -.02em; font-weight: 700;
+}
+.strip-spark { font-size: 24px; line-height: 1; font-weight: 400; }
+
+.section-space { padding-block: 96px; }
+.section-heading {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 24px; margin-bottom: 42px;
+}
+.section-number { color: var(--blue); margin-right: 8px; }
+.section-aside { color: var(--muted); font-size: 12px; }
+h2 { font-size: clamp(32px, 3.3vw, 46px); line-height: 1.4;
+  font-weight: 700; letter-spacing: -.04em; }
+.philosophy-grid { display: grid; grid-template-columns: 1fr 1fr;
+  gap: 64px; align-items: center; }
+.philosophy-copy h2 span { color: var(--blue); }
+.philosophy-copy p { font-size: 16px; color: var(--muted);
+  line-height: 1.85; max-width: 420px; margin-top: 24px; }
+.philosophy-copy .intro-text { font-size: 19px; color: var(--ink); margin-top: 29px; }
+.philosophy-figure { margin: 0; position: relative; }
+.moment-illustration { width: 100%; aspect-ratio: 544 / 372;
+  border-radius: var(--radius); border: 1px solid #d7dde2; }
+.philosophy-figure figcaption { display: flex; align-items: center;
+  gap: 9px; margin-top: 16px; font-size: 13px; color: var(--muted); }
+.caption-dot { width: 5px; height: 5px; background: var(--blue);
+  border-radius: 50%; flex-shrink: 0; }
+.experience { background: var(--ink); color: var(--paper); }
+.experience .section-number { color: var(--lime); }
+.live-label { display: flex; align-items: center; gap: 7px;
+  color: #cbd2d9; font-size: 12px; }
+.live-label .status-dot { background: var(--lime); }
+.experience-heading { display: flex; justify-content: space-between;
+  align-items: end; gap: 40px; margin-bottom: 38px; }
+.experience-heading h2 span { color: var(--lime); }
+.experience-intro { max-width: 440px; }
+.experience-intro > p { font-size: 15px; color: #cbd2d9; line-height: 1.85; }
+.experience-controls { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 23px; }
+.experience-controls button { display: inline-flex; align-items: center;
+  justify-content: space-between; gap: 18px; min-height: 44px;
+  padding: 11px 17px; border: 1px solid #697887; border-radius: 999px;
+  color: var(--paper); background: transparent; font-size: 13px; }
+.experience-controls button:hover { color: var(--ink); background: var(--lime);
+  border-color: var(--lime); }
+.experience-controls button span { font-size: 17px; }
+.experience :focus-visible { outline-color: var(--lime); }
+.experience-surface { position: relative; height: 360px; border-radius: var(--radius);
+  border: 1px solid #52606d; background: #283640;
+  cursor: crosshair; overflow: hidden; touch-action: pan-y; }
+.experience-surface canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.surface-prompt { position: absolute; top: 30%; left: 0; right: 0;
+  display: flex; flex-direction: column; align-items: center; gap: 13px;
+  pointer-events: none; color: #d1d9dd; font-size: 14px; }
+.prompt-symbol { font-size: 38px; color: var(--lime); line-height: 1; }
+.surface-corner, .surface-index { position: absolute; bottom: 24px;
+  pointer-events: none; color: #cbd2d9; font-size: 9px; letter-spacing: .08em; }
+.surface-corner { left: 26px; }
+.surface-index { right: 26px; font-size: 24px; line-height: 1; }
+.experience-caption { display: flex; justify-content: space-between;
+  gap: 18px; margin-top: 17px; font-size: 12px; line-height: 1.8; color: #cbd2d9; }
+.experience-caption #scene-status { flex-shrink: 0; color: var(--lime); }
+.principles-heading { display: flex; justify-content: space-between;
+  align-items: end; gap: 36px; }
+.principles-heading > p { color: var(--muted); font-size: 15px;
+  line-height: 1.9; padding-bottom: 5px; }
+.title-dot { color: var(--blue); }
+.principles-grid { display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 27px; margin-top: 55px; }
+.principle { padding-top: 22px; border-top: 1px solid var(--ink); }
+.principle-top { display: flex; justify-content: space-between;
+  align-items: center; gap: 12px; min-height: 44px; margin-bottom: 24px; }
+.principle-top > span { font-size: 10px; letter-spacing: .025em;
+  font-weight: 600; color: var(--muted); }
+.principle svg { width: 44px; height: 44px; stroke: var(--blue); order: -1;
+  stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.principle h3 { font-size: 20px; font-weight: 700; letter-spacing: -.04em; }
+.principle p { font-size: 15px; line-height: 1.85; color: var(--muted);
+  margin-top: 17px; }
+.trust-panel { display: grid; grid-template-columns: 1.15fr .85fr;
+  background: #e7edf4; border-radius: var(--radius); overflow: hidden; }
+.trust-copy { padding: 48px; display: flex; flex-direction: column;
+  justify-content: center; }
+.trust-copy h2 { margin-top: 26px; font-size: clamp(28px, 2.8vw, 38px); }
+.trust-copy > p:not(.eyebrow) { margin-top: 20px; font-size: 15px;
+  line-height: 1.85; color: var(--muted); text-wrap: balance; }
+.trust-promises { list-style: none; margin: 27px 0 0; padding: 0; }
+.trust-promises li { display: flex; align-items: baseline; gap: 12px;
+  font-size: 14px; padding-block: 13px; border-top: 1px solid #cbd2d9;
+  line-height: 1.8; word-break: keep-all; text-wrap: balance; }
+.trust-promises li > span { color: var(--blue); font-size: 17px; flex-shrink: 0; }
+.trust { padding-bottom: 96px; }
+.trust-visual { min-width: 0; display: flex; flex-direction: column;
+  justify-content: center; align-items: center; padding: 32px 32px 32px 0; }
+.trust-illustration { width: 100%; max-width: 360px; height: auto; }
+.trust-caption { margin-top: 12px; color: var(--blue); font-size: 11px;
+  font-weight: 600; letter-spacing: .1em; }
+.site-footer { background: var(--lime); padding-block: 44px 34px; }
+.footer-top { display: flex; justify-content: space-between;
+  align-items: center; gap: 24px; }
+.footer-top a { font-size: 12px; padding: 12px 0; min-height: 44px; }
+.footer-top a span { font-size: 19px; margin-left: 14px; }
+.footer-statement { font-size: clamp(27px, 3.4vw, 46px); line-height: 1.5;
+  font-weight: 600; letter-spacing: -.05em; padding-block: 52px 68px; }
+.footer-statement > span { text-decoration: underline; text-underline-offset: 9px;
+  text-decoration-thickness: 2px; }
+.footer-bottom { border-top: 1px solid rgb(31 41 51 / 30%); padding-top: 25px;
+  display: flex; justify-content: space-between; align-items: end; gap: 30px; }
+.footer-wordmark { font-size: clamp(68px, 10vw, 142px); line-height: 1.06;
+  letter-spacing: -.06em; font-weight: 800; display: flex; align-items: flex-start; }
+.footer-wordmark > span { font-size: .45em; line-height: 1; margin-left: 12px; }
+.footer-bottom > div { font-size: 13px; line-height: 1.9; text-align: right; }
+.copyright { margin-top: 12px; font-size: 11px; }
+
+@media (max-width: 1100px) {
+  :root { --gutter: 36px; }
+  .site-navigation { gap: 22px; }
+  .hero-grid { gap: 24px; }
+  .hero h1 { font-size: clamp(48px, 6vw, 70px); }
+  .hero-spark { width: 58px; height: 58px; margin-left: 16px; }
+  .sheet-front { padding: 16px; }
+  .philosophy-grid { gap: 40px; }
+  .principles-grid { gap: 22px; grid-template-columns: repeat(2, 1fr); }
+  .trust-copy { padding: 35px 28px; }
+}
+@media (max-width: 760px) {
+  html { scroll-padding-top: 85px; }
+  :root { --gutter: 24px; }
+  .site-header { min-height: 73px; padding: 16px var(--gutter); flex-wrap: wrap; }
+  .wordmark { font-size: 29px; }
+  .menu-toggle {
+    display: flex; align-items: center; gap: 12px;
+    min-height: 42px; padding: 6px 0 6px 14px;
+    border: 0; background: none; font-size: 12px; color: var(--ink);
+  }
+  .menu-lines { width: 20px; height: 12px; border-block: 1.5px solid; }
+  .menu-toggle[aria-expanded="true"] .menu-lines {
+    height: 0; border-top: 0; transform: rotate(-45deg); position: relative;
+  }
+  .menu-toggle[aria-expanded="true"] .menu-lines::after {
+    content: ""; position: absolute; width: 20px; border-top: 1.5px solid;
+    transform: rotate(90deg);
+  }
+  .site-navigation {
+    width: 100%; padding-top: 16px; gap: 0;
+    flex-direction: column; align-items: stretch;
+  }
+  .site-navigation a { padding: 16px 0; border-top: 1px solid var(--line); }
+  .site-navigation .nav-experience {
+    margin-top: 10px; padding: 14px 18px; justify-content: space-between;
+  }
+  .hero { padding-top: 25px; }
+  .hero-note { display: none; }
+  .hero-grid { grid-template-columns: 1fr; gap: 32px; padding-block: 32px 30px; }
+  .hero h1 { font-size: clamp(46px, 10.8vw, 76px); }
+  .hero-spark { width: 55px; height: 55px; margin-left: 18px; }
+  .hero-description { margin-top: 23px; font-size: 15px; }
+  .hero .button { margin-top: 23px; }
+  .hero-art { aspect-ratio: 1.22; max-width: 460px; width: 100%; margin-inline: auto; }
+  .sheet-front { padding: 12px; }
+  .sheet-story { font-size: clamp(40px, 12.5vw, 78px); }
+  .sheet-story > span { font-size: .7em; right: -5px; top: -5px; }
+  .sheet-bottom { padding-top: 8px; font-size: 9px; }
+  .sheet-label { font-size: 9px; }
+  .art-sticker { right: 0; bottom: 32px; padding: 12px 14px; font-size: 11px; }
+  .art-caption { left: 12px; right: 12px; font-size: 8px; }
+  .hero-bottom { align-items: flex-start; font-size: 10px; }
+  .hero-bottom > span { max-width: 175px; line-height: 1.8; }
+  .hero-bottom a { white-space: nowrap; font-size: 8px; line-height: 1.8; }
+  .hero-bottom a span { margin-left: 8px; }
+  .brand-strip { display: grid; grid-template-columns: repeat(2, 1fr);
+    gap: 12px 20px; padding: 18px var(--gutter); text-align: center; font-size: 12px; }
+  .strip-spark { display: none; }
+  .section-space { padding-block: 60px; }
+  .section-heading { margin-bottom: 35px; }
+  .section-heading .eyebrow { font-size: 10px; }
+  .section-aside { display: none; }
+  .philosophy-grid { grid-template-columns: 1fr; gap: 32px; }
+  .philosophy-copy p { max-width: 100%; font-size: 15px; }
+  .philosophy-copy .intro-text { font-size: 18px; }
+  .philosophy-figure figcaption { font-size: 12px; }
+  .experience-heading { flex-direction: column; align-items: stretch; gap: 25px; }
+  .experience-intro { max-width: 100%; }
+  .experience-intro > p { font-size: 14px; }
+  .experience-controls { display: grid; grid-template-columns: 1fr 1fr;
+    gap: 10px; margin-top: 19px; }
+  .experience-controls button { min-width: 0; padding: 11px 12px;
+    gap: 8px; font-size: 12px; }
+  .experience-surface { height: 300px; border-radius: 18px; }
+  .experience-caption { flex-direction: column; gap: 5px; font-size: 12px; }
+  .surface-corner { left: 19px; font-size: 7px; }
+  .principles-heading { flex-direction: column; align-items: stretch; gap: 22px; }
+  .principles-heading > p { font-size: 14px; }
+  .principles-grid { margin-top: 35px; gap: 35px 22px; }
+  .principle-top { flex-direction: column; align-items: flex-start;
+    gap: 16px; margin-bottom: 14px; }
+  .principle-top > span { font-size: 10px; }
+  .principle h3 { font-size: 19px; }
+  .principle p { font-size: 14px; margin-top: 12px; }
+  .trust-panel { grid-template-columns: 1fr; }
+  .trust-copy { padding: 32px 24px; }
+  .trust-copy h2 { font-size: 30px; margin-top: 27px; }
+  .trust-promises li { font-size: 14px; }
+  .trust { padding-bottom: 60px; }
+  .trust-visual { padding: 0 24px 28px; }
+  .trust-illustration { max-width: 260px; }
+  .site-footer { padding-block: 31px 28px; }
+  .footer-top .eyebrow { font-size: 9px; }
+  .footer-statement { font-size: 29px; padding-block: 39px 50px; }
+  .footer-bottom { align-items: flex-start; flex-direction: column; gap: 27px; }
+  .footer-wordmark { font-size: clamp(65px, 20vw, 145px); }
+  .footer-bottom > div { text-align: left; }
+}
+@media (max-width: 480px) {
+  .principles-grid { grid-template-columns: 1fr; gap: 25px; }
+  .principle { display: grid; grid-template-columns: 44px minmax(0, 1fr);
+    column-gap: 20px; row-gap: 9px; }
+  .principle-top { grid-column: 1; grid-row: 1 / span 2; margin: 0; }
+  .principle-top > span { display: none; }
+  .principle h3, .principle p { grid-column: 2; }
+  .principle p { margin-top: 0; }
+}
+@media (max-width: 360px) {
+  :root { --gutter: 20px; }
+  .hero-bottom { gap: 12px; }
+  .hero-bottom > span { max-width: 145px; }
+  .desktop-break { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+</style>
+  <style>
+/* 파비콘과 메인의 기존 색·굵기·기하 도형을 이어 가는 시안 전용 보정. */
+:root { --gutter: 64px; --radius: 28px; }
+html { scroll-padding-top: 108px; }
+.preview-bar { display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 40px; padding: 8px max(var(--gutter), calc((100vw - 1312px) / 2)); background: #e9eef7; border-bottom: 1px solid #d9e1ee; font-size: 11px; color: var(--muted); }
+.preview-bar a { min-height: 24px; display: inline-flex; align-items: center; gap: 12px; color: var(--ink); }
+.site-header { min-height: 88px; padding-block: 18px; background: rgb(245 247 250 / 97%); }
+.wordmark { align-items: center; gap: 11px; font-size: 31px; letter-spacing: -1.7px; }
+.wordmark-icon { width: 36px; height: 36px; flex: none; }
+.wordmark-name { display: inline-flex; align-items: baseline; }
+.brand-dot { background: var(--lime); width: 7px; height: 7px; margin-left: 3px; }
+.site-navigation { gap: 32px; }
+.hero { padding-top: 27px; }
+.hero-topline .eyebrow { gap: 9px; }
+.hero-topline .status-dot { width: 7px; height: 7px; border-radius: 1px; }
+.hero-note { font-size: 12px; }
+.hero-grid { grid-template-columns: 1fr 1.06fr; gap: 48px; padding-block: 28px 24px; }
+.hero h1 { font-size: clamp(62px, 5.7vw, 82px); font-weight: 800; line-height: 1.25; letter-spacing: -.055em; }
+.hero-square { display: inline-block; width: 18px; height: 18px; border-radius: 3px; background: var(--lime); margin-left: 18px; vertical-align: .07em; }
+.hero-description { font-size: 16px; line-height: 1.9; margin-top: 27px; }
+.hero-actions { margin-top: 28px; }
+.hero .button { margin-top: 0; }
+.button { border-radius: 14px; min-height: 54px; padding: 15px 21px; gap: 33px; }
+.button-primary { background: var(--blue); color: white; border-color: var(--blue); }
+.button-primary:hover { background: #294bb7; border-color: #294bb7; }
+.hero-art { aspect-ratio: 1.19; }
+.hero-art::before { content: none; }
+.brand-story-art { width: 100%; height: 100%; }
+.art-caption { bottom: 1px; left: 48px; right: 24px; font-size: 10px; }
+.hero-bottom { padding: 20px 0 23px; font-size: 12px; }
+.hero-bottom > span { max-width: none; }
+.brand-strip { border-color: #b6d955; padding-block: 14px; gap: 20px; font-size: 15px; }
+.strip-spark { font-size: 18px; }
+.section-space { padding-block: 100px; }
+.section-heading { margin-bottom: 40px; }
+.section-heading .eyebrow, .trust-copy > .eyebrow { font-size: 11px; }
+.section-number { display: inline-flex; justify-content: center; align-items: center; min-width: 27px; height: 27px; border: 1px solid #c6d3ee; background: #eaf0fd; border-radius: 8px; font-size: 10px; margin-right: 4px; letter-spacing: 0; }
+h2 { font-size: clamp(35px, 3.5vw, 50px); line-height: 1.45; font-weight: 800; letter-spacing: -.045em; }
+.philosophy-grid { grid-template-columns: 1fr 1fr; gap: 78px; align-items: start; }
+.philosophy-copy p { max-width: 440px; font-size: 15px; margin-top: 23px; line-height: 1.95; }
+.philosophy-copy .intro-text { font-size: 18px; margin-top: 28px; line-height: 1.9; }
+.moment-illustration { aspect-ratio: 1.4; border: 0; border-radius: 28px; }
+.philosophy-figure figcaption { font-size: 12px; margin-top: 16px; }
+.caption-dot { border-radius: 1px; width: 6px; height: 6px; }
+.experience { background: #202b3a; }
+.experience .section-number { border-color: #5b6b50; background: transparent; color: var(--lime); }
+.experience .status-dot { border-radius: 1px; }
+.experience-heading { margin-bottom: 34px; }
+.experience-heading h2 { font-size: 44px; }
+.experience-intro > p { font-size: 14px; line-height: 1.95; }
+.experience-controls { gap: 12px; margin-top: 20px; }
+.experience-controls button { border-radius: 12px; min-height: 46px; padding-inline: 16px; }
+.experience-controls button[aria-pressed='true'] { color: var(--ink); background: var(--lime); border-color: var(--lime); }
+.experience-surface { background: #26344b; border-color: #53627b; height: 370px; border-radius: 24px; }
+.surface-prompt { top: 31%; }
+.experience-surface.has-moments .surface-prompt { opacity: 0; }
+.surface-corner { font-size: 10px; letter-spacing: .05em; }
+.experience-caption { margin-top: 18px; font-size: 12px; }
+.principles-grid { gap: 28px; margin-top: 48px; }
+.principle { padding-top: 24px; border-color: #c7d0dc; }
+.principle-top { margin-bottom: 20px; }
+.principle-top > span { font-size: 10px; }
+.principle svg { width: 57px; height: 57px; padding: 10px; border-radius: 16px; background: #e9eff9; stroke-width: 2.7; }
+.principle h3 { font-size: 21px; font-weight: 800; }
+.principle p { font-size: 14px; line-height: 1.95; margin-top: 14px; }
+.trust { padding-bottom: 100px; }
+.trust-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 78px; align-items: center; }
+.trust-copy { padding: 0; }
+.trust-copy h2 { font-size: clamp(35px, 3.5vw, 50px); margin-top: 40px; }
+.trust-copy > p:not(.eyebrow) { font-size: 15px; line-height: 1.95; margin-top: 23px; text-wrap: initial; }
+.trust-promises { margin-top: 28px; }
+.trust-promises li { font-size: 14px; line-height: 1.9; padding-block: 16px; border-color: #c7d0dc; text-wrap: initial; }
+.trust-promises li > .promise-square { display: inline-block; width: 7px; height: 7px; border-radius: 1px; background: var(--blue); flex: none; }
+.trust-visual { padding: 0; }
+.trust-illustration { max-width: 390px; }
+.trust-caption { font-size: 10px; letter-spacing: .06em; }
+.site-footer { padding-block: 37px 31px; }
+.footer-statement { font-weight: 700; font-size: clamp(29px, 3.5vw, 50px); line-height: 1.55; padding-block: 43px 54px; }
+.footer-statement > span { text-decoration-color: var(--blue); text-decoration-thickness: 4px; text-underline-offset: 10px; }
+.footer-wordmark { font-size: clamp(68px, 9vw, 130px); }
+.footer-bottom > div { font-size: 12px; }
+@media (max-width: 1100px) {
+ :root { --gutter: 36px; }
+ .site-navigation { gap: 20px; }.site-navigation a { font-size: 13px; }
+ .hero-grid { gap: 26px; }.hero h1 { font-size: clamp(50px, 6vw, 66px); }
+ .hero-description { font-size: 15px; }
+ .philosophy-grid { gap: 42px; }.principles-grid { gap: 36px; }
+ .trust-grid { gap: 42px; }
+}
+@media (max-width: 760px) {
+ :root { --gutter: 24px; }
+ html { scroll-padding-top: 88px; }
+ .preview-bar { min-height: 35px; font-size: 10px; gap: 12px; padding-block: 7px; }
+ .preview-bar > span { max-width: 170px; }.preview-bar a { flex: none; font-size: 10px; gap: 8px; }
+ .site-header { min-height: 76px; padding-block: 14px; }
+ .wordmark { gap: 9px; font-size: 27px; }.wordmark-icon { width: 32px; height: 32px; }
+ .site-navigation { gap: 0; }.site-navigation a { font-size: 14px; }
+ .hero { padding-top: 24px; }.hero-grid { grid-template-columns: 1fr; gap: 16px; padding-block: 30px 16px; }
+ .hero h1 { font-size: clamp(46px, 11.6vw, 76px); line-height: 1.28; }
+ .hero-square { width: 13px; height: 13px; border-radius: 2px; margin-left: 13px; }
+ .hero-description { margin-top: 22px; font-size: 14px; line-height: 1.95; }
+ .hero-actions { margin-top: 23px; }.button { min-height: 50px; padding: 14px 17px; font-size: 13px; gap: 24px; border-radius: 12px; }
+ .hero-art { max-width: 420px; aspect-ratio: 1.24; }.art-caption { left: 23px; right: 12px; font-size: 9px; }
+ .hero-bottom { gap: 12px; padding-block: 17px 20px; font-size: 11px; }
+ .brand-strip { padding: 16px 24px; font-size: 11px; gap: 10px 20px; }
+ .section-space { padding-block: 63px; }.section-heading { margin-bottom: 32px; }.section-heading .eyebrow, .trust-copy > .eyebrow { font-size: 10px; gap: 8px; }
+ .section-number { min-width: 24px; height: 24px; font-size: 9px; border-radius: 7px; margin-right: 3px; }
+ h2 { font-size: 34px; line-height: 1.45; }.philosophy-grid { grid-template-columns: 1fr; gap: 30px; }
+ .philosophy-copy .intro-text { font-size: 17px; margin-top: 25px; }.philosophy-copy p { font-size: 14px; line-height: 1.95; margin-top: 22px; }
+ .moment-illustration { border-radius: 22px; }.philosophy-figure figcaption { font-size: 11px; margin-top: 13px; }
+ .experience-heading h2 { font-size: 34px; }.experience-heading { gap: 23px; margin-bottom: 25px; }.experience-intro > p { font-size: 13px; }
+ .experience-controls { margin-top: 18px; gap: 10px; }.experience-controls button { border-radius: 11px; font-size: 12px; min-height: 46px; padding-inline: 13px; }
+ .experience-surface { height: 300px; border-radius: 20px; }.surface-prompt { font-size: 13px; }.surface-corner { font-size: 9px; left: 18px; }.experience-caption { font-size: 11px; margin-top: 15px; }
+ .principles-heading { gap: 21px; }.principles-grid { gap: 31px 22px; margin-top: 32px; }
+ .principle { padding-top: 22px; }.principle-top { margin-bottom: 14px; }.principle svg { width: 50px; height: 50px; border-radius: 14px; padding: 9px; }
+ .principle h3 { font-size: 20px; }.principle p { font-size: 13px; line-height: 1.95; }
+ .trust { padding-bottom: 63px; }.trust-grid { grid-template-columns: 1fr; gap: 24px; }.trust-copy h2 { font-size: 34px; margin-top: 32px; }
+ .trust-copy > p:not(.eyebrow) { font-size: 14px; }.trust-promises { margin-top: 25px; }.trust-promises li { font-size: 13px; gap: 12px; padding-block: 15px; }
+ .trust-illustration { max-width: 300px; }.trust-caption { font-size: 9px; }
+ .site-footer { padding-block: 30px 28px; }.footer-statement { font-size: 28px; padding-block: 34px 34px; line-height: 1.6; }.footer-statement > span { text-decoration-thickness: 3px; text-underline-offset: 8px; }
+ .footer-wordmark { font-size: clamp(65px, 20vw, 125px); }
+}
+@media (max-width: 480px) {
+ .principle { grid-template-columns: 50px minmax(0,1fr); column-gap: 18px; row-gap: 9px; }
+ .principle-top { margin-bottom: 0; }.principle p { margin-top: 0; }
+}
+@media (max-width: 360px) { :root { --gutter: 20px; } }
+
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <aside class="preview-bar" aria-label="디자인 시안 안내">
+    <span>현재 메인 스타일 · 디자인 개선 시안</span>
+    <a href="../../index.html">기존 메인 보기 <span aria-hidden="true">↗</span></a>
+  </aside>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Bixtory 처음으로">
+      <img class="wordmark-icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMzNTViZDciLz4KICA8cGF0aCBkPSJNMTkgMTN2MzVtMC0xMmExMiAxMiAwIDEgMSAxMiAxMkgxOSIKICAgIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y1ZjdmYSIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNNDYgNDZoOHY4aC04eiIgZmlsbD0iI2QxZjU2OCIvPgo8L3N2Zz4K" alt="" width="36" height="36">
+      <span class="wordmark-name">bixtory<span class="brand-dot" aria-hidden="true"></span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false"
+      aria-controls="site-navigation">
+      <span class="menu-label">메뉴</span>
+      <span class="menu-lines" aria-hidden="true"></span>
+    </button>
+    <nav class="site-navigation" id="site-navigation" aria-label="주 메뉴">
+      <a href="#philosophy">우리의 생각</a>
+      <a href="#principles">선택의 기준</a>
+      <a href="#trust">지키는 약속</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero section-wrap" id="top" aria-labelledby="hero-title">
+      <div class="hero-topline">
+        <p class="eyebrow"><span class="status-dot"></span> BIG + STORY</p>
+        <p class="hero-note">작은 일상에서 시작하는 큰 이야기</p>
+      </div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">시간이 쌓이는<br><span>기술.</span><span class="hero-square" aria-hidden="true"></span></h1>
+          <p class="hero-description">
+            디지털 위에 사람의 일상이 자연스럽게 쌓여,<br class="desktop-break">
+            시간이 지나서 의미가 커지는 브랜드.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#experience">직접 느껴보기 <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <svg class="brand-story-art" xmlns="http://www.w3.org/2000/svg" viewBox="0 24 640 516" role="img" aria-labelledby="title">
+  <title id="title">파랑 b 심벌과 작은 장면이 겹쳐 쌓이는 이야기</title>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#355bd7" stroke-opacity=".07"/></pattern>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="20" stdDeviation="16" flood-color="#1f2933" flood-opacity=".12"/></filter>
+  </defs>
+  <ellipse cx="322" cy="277" rx="277" ry="221" fill="#e9eef7" transform="rotate(-12 322 277)"/>
+  <ellipse cx="322" cy="277" rx="277" ry="221" fill="url(#grid)" transform="rotate(-12 322 277)"/>
+  <g transform="rotate(12 367 246)"><rect x="235" y="91" width="272" height="332" rx="27" fill="#d1f568" stroke="#1f2933" stroke-width="2"/><path d="M264 125h70m-70 15h44" stroke="#355bd7" stroke-width="3" stroke-linecap="round"/></g>
+  <g transform="rotate(-2 302 249)"><rect x="151" y="89" width="303" height="340" rx="27" fill="#fff" stroke="#1f2933" stroke-width="2"/></g>
+  <g transform="rotate(-9 295 275)" filter="url(#shadow)">
+    <svg x="144" y="123" width="302" height="302" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="14" fill="#355bd7"/>
+      <path d="M19 13v35m0-12a12 12 0 1 1 12 12H19" fill="none" stroke="#f5f7fa" stroke-width="8" stroke-linecap="round"/>
+      <path d="M46 46h8v8h-8z" fill="#d1f568"/>
+    </svg>
+  </g>
+  <g transform="rotate(5 473 397)"><rect x="388" y="350" width="171" height="96" rx="22" fill="#f5f7fa" stroke="#1f2933" stroke-width="2"/><rect x="407" y="371" width="9" height="9" rx="1" fill="#355bd7"/><text x="429" y="381" fill="#1f2933" font-family="Inter, Noto Sans KR, Malgun Gothic, sans-serif" font-size="17" font-weight="700">한 장면씩,</text><text x="429" y="409" fill="#1f2933" font-family="Inter, Noto Sans KR, Malgun Gothic, sans-serif" font-size="17" font-weight="700">나답게.</text></g>
+  <g fill="none" stroke="#355bd7" stroke-width="2.5" stroke-linecap="round"><path d="M91 346v24h24"/><path d="M491 85h24v24"/></g>
+  <rect x="102" y="143" width="12" height="12" rx="2" fill="#d1f568"/>
+  <circle cx="535" cy="294" r="5" fill="#355bd7"/>
+</svg>
+
+          <div class="art-caption"><span>SMALL MOMENTS. BIG STORY.</span><span aria-hidden="true">01 — ∞</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span>기록하려 애쓰지 않아도, 이야기는 남으니까.</span>
+      </div>
+    </section>
+    <div class="brand-strip" aria-hidden="true">
+      <span>LIVE NATURALLY</span><span class="strip-spark">✳</span>
+      <span>LET TIME TELL</span><span class="strip-spark">✳</span>
+      <span>STAY YOURSELF</span><span class="strip-spark">✳</span>
+      <span>BIG + STORY</span>
+    </div>
+    <section class="philosophy section-wrap section-space" id="philosophy"
+      aria-labelledby="philosophy-title">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="section-number">01</span> OUR PHILOSOPHY</p>
+        <span class="section-aside">우리가 바라보는 일상</span>
+      </div>
+      <div class="philosophy-grid">
+        <div class="philosophy-copy">
+          <h2 id="philosophy-title">매일의 선택이,<br>나라는 <span>이야기로.</span></h2>
+          <p class="intro-text">매일 고르는 것에는<br>각자의 취향과 생각이 담겨 있습니다.</p>
+          <p>작은 선택들이 쌓여 각자의 이야기가 됩니다.</p>
+        </div>
+        <figure class="philosophy-figure">
+          <svg class="moment-illustration" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" role="img" aria-labelledby="moments-art-title">
+  <title id="moments-art-title">작은 장면이 서로 이어져 만드는 나의 이야기</title>
+  <defs><pattern id="moments-grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#355bd7" stroke-opacity=".07"/></pattern></defs>
+  <rect width="560" height="400" rx="28" fill="#e9eef7"/>
+  <rect width="560" height="400" rx="28" fill="url(#moments-grid)"/>
+  <path d="M92 257C130 120 373 89 474 214" fill="none" stroke="#355bd7" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round"/>
+  <g transform="rotate(-10 126 231)"><rect x="52" y="146" width="148" height="170" rx="22" fill="#f5f7fa" stroke="#1f2933" stroke-width="2"/><circle cx="115" cy="215" r="37" fill="#355bd7"/><circle cx="142" cy="215" r="25" fill="#d1f568"/><path d="M77 279h61" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/></g>
+  <g transform="rotate(3 285 194)"><rect x="201" y="86" width="168" height="214" rx="24" fill="#355bd7" stroke="#1f2933" stroke-width="2"/><g fill="none" stroke="#d1f568" stroke-width="2.7"><circle cx="285" cy="184" r="49"/><circle cx="285" cy="184" r="32"/><circle cx="285" cy="184" r="15"/></g><path d="M231 261h68" stroke="#f5f7fa" stroke-width="3" stroke-linecap="round"/></g>
+  <g transform="rotate(11 433 246)"><rect x="363" y="164" width="142" height="165" rx="22" fill="#d1f568" stroke="#1f2933" stroke-width="2"/><g fill="none" stroke="#355bd7" stroke-width="4" stroke-linecap="round"><path d="M434 198v72m-36-36h72m-62-26 52 52m0-52-52 52"/></g><path d="M388 301h45" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/></g>
+  <rect x="445" y="102" width="12" height="12" rx="2" fill="#355bd7"/>
+  <circle cx="102" cy="101" r="6" fill="#d1f568"/>
+</svg>
+
+          <figcaption>
+            <span class="caption-dot" aria-hidden="true"></span>
+            <span>작은 순간도, 쌓이면 달라지니까.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="experience" id="experience"
+      aria-labelledby="experience-title">
+      <div class="section-wrap section-space">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="section-number">02</span> FEEL THE IDEA</p>
+          <span class="live-label"><span class="status-dot"></span> 작은 체험</span>
+        </div>
+        <div class="experience-heading">
+          <h2 id="experience-title">흔적은,<br><span>자연스럽게.</span></h2>
+          <div class="experience-intro">
+            <p>움직임이 쌓여 하나의 장면이 됩니다.</p>
+            <div class="experience-controls">
+              <button id="motion-toggle" type="button" aria-pressed="false">
+                움직임 멈추기 <span aria-hidden="true">Ⅱ</span>
+              </button>
+              <button id="clear-scene" type="button">
+                장면 비우기 <span aria-hidden="true">↺</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="experience-surface" id="experience-surface" tabindex="0"
+          role="group" aria-label="움직임으로 만드는 장면"
+          aria-describedby="experience-help"
+          aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight">
+          <canvas id="sedimentCanvas" aria-hidden="true"></canvas>
+          <div class="surface-prompt" aria-hidden="true">
+            <span class="prompt-symbol">✳</span>
+            <span>당신의 움직임을 남겨보세요.</span>
+          </div>
+          <span class="surface-corner" aria-hidden="true">YOUR EVERYDAY, LAYER BY LAYER.</span>
+          <span class="surface-index" aria-hidden="true">∞</span>
+        </div>
+        <div class="experience-caption">
+          <p id="experience-help">마우스를 움직이거나 화면을 터치해 보세요.
+            키보드는 체험 영역에서 방향키를 사용하세요.</p>
+          <p id="scene-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="principles section-wrap section-space" id="principles"
+      aria-labelledby="principles-title">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="section-number">03</span> OUR PRINCIPLES</p>
+      </div>
+      <div class="principles-heading">
+        <h2 id="principles-title">오래 남을 것을<br>선택합니다<span class="title-dot">.</span></h2>
+      </div>
+      <div class="principles-grid">
+        <article class="principle">
+          <div class="principle-top"><span>01 / NATURAL</span>
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M32 54V29M32 40C12 41 10 27 10 15c16 0 25 5 22 25Z
+                M32 31c0-15 10-22 24-22 0 17-8 25-24 22Z"/>
+            </svg>
+          </div>
+          <h3>자연스러움</h3>
+          <p>평소의 행동 안에서 자연스럽게 쓸 수 있는 기술을 만듭니다.</p>
+        </article>
+        <article class="principle">
+          <div class="principle-top"><span>02 / TIME</span>
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M16 8h32M16 56h32M20 8c0 13 3 17 12 24
+                9-7 12-11 12-24M20 56c0-13 3-17 12-24
+                9 7 12 11 12 24M24 48h16"/>
+            </svg>
+          </div>
+          <h3>시간의 가치</h3>
+          <p>시간이 지난 뒤에도 의미가 남는 것을 선택합니다.</p>
+        </article>
+        <article class="principle">
+          <div class="principle-top"><span>03 / QUIET</span>
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <circle cx="32" cy="32" r="23"/><path d="M21 32h22"/>
+            </svg>
+          </div>
+          <h3>일상의 흐름</h3>
+          <p>하던 일에 집중할 수 있도록 불필요한 개입을 줄입니다.</p>
+        </article>
+        <article class="principle">
+          <div class="principle-top"><span>04 / MOMENTS</span>
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M10 23V10h13M41 10h13v13M54 41v13H41M23 54H10V41"/>
+              <circle cx="32" cy="32" r="9"/>
+            </svg>
+          </div>
+          <h3>실제 경험</h3>
+          <p>사용자가 실제로 겪은 순간을 중요하게 생각합니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="trust section-wrap" id="trust" aria-labelledby="trust-title">
+      <div class="trust-grid">
+        <div class="trust-copy">
+          <p class="eyebrow"><span class="section-number">04</span> BUILT ON TRUST</p>
+          <h2 id="trust-title">기술은 투명하게.<br>경험은 조용하게.</h2>
+          <p>사용자의 데이터를 다루는 기준입니다.</p>
+          <ul class="trust-promises">
+            <li><span class="promise-square" aria-hidden="true"></span> 우리는 사용자를 감시하지 않습니다.</li>
+            <li><span class="promise-square" aria-hidden="true"></span>
+              데이터는 사용자의 ‘시간’에 속합니다.</li>
+            <li><span class="promise-square" aria-hidden="true"></span>
+              수집은 최소화하고, 보존과 해석의 책임을 집니다.</li>
+          </ul>
+        </div>
+        <div class="trust-visual">
+          <svg class="trust-illustration" viewBox="40 70 420 400"
+            role="img" aria-labelledby="trust-art-title">
+            <title id="trust-art-title">사용자의 시간을 지키는 약속</title>
+            <circle cx="250" cy="263" r="172" fill="none"
+              stroke="#355bd7" stroke-opacity=".2"/>
+            <circle cx="250" cy="263" r="132" fill="#d1f568"/>
+            <g transform="rotate(10 272 273)">
+              <rect x="166" y="132" width="216" height="282" rx="18"
+                fill="#b7cbf1" stroke="#1f2933" stroke-width="2"/>
+            </g>
+            <g transform="rotate(-9 238 255)">
+              <rect x="128" y="104" width="220" height="300" rx="18"
+                fill="#f5f7fa" stroke="#1f2933" stroke-width="2"/>
+              <path d="M153 134h68m-68 10h42" stroke="#52606d"
+                stroke-width="2"/>
+              <circle cx="322" cy="138" r="6" fill="#355bd7"/>
+              <path d="m238 176 63 23v49c0 44-63 78-63 78
+                s-63-34-63-78v-49Z" fill="#355bd7"/>
+              <circle cx="238" cy="236" r="17" fill="#d1f568"/>
+              <path d="m230 247-5 29h26l-5-29Z" fill="#d1f568"/>
+              <path d="M153 354h105m-105 16h75" stroke="#355bd7"
+                stroke-width="2"/>
+              <path d="m298 353 9 9 17-21" fill="none" stroke="#355bd7"
+                stroke-width="3"/>
+            </g>
+            <g fill="none" stroke="#d1f568" stroke-width="2">
+              <path d="M95 76v34m-17-17h34M408 365v26m-13-13h26"/>
+            </g>
+            <circle cx="419" cy="139" r="8" fill="#d1f568"/>
+            <circle cx="91" cy="405" r="4" fill="#f5f7fa"/>
+          </svg>
+          <span class="trust-caption">YOUR TIME. YOUR STORY.</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="section-wrap">
+      <div class="footer-top">
+        <p class="eyebrow">THE BIXTORY MANIFESTO</p>
+        <a href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
+      </div>
+      <p class="footer-statement">커지지 않아도 됩니다.<br>
+        대신, <span>오래 남아야 합니다.</span></p>
+      <div class="footer-bottom">
+        <a class="footer-wordmark" href="#top" aria-label="Bixtory 처음으로">
+          bixtory<span aria-hidden="true">↗</span>
+        </a>
+        <div><p>작은 일상이, 큰 이야기가 되도록.</p>
+          <p class="copyright">© 2026 Bixtory.</p></div>
+      </div>
+    </div>
+  </footer>
+<script>
+"use strict";
+
+(() => {
+  const menuToggle = document.querySelector(".menu-toggle");
+  const navigation = document.querySelector("#site-navigation");
+  const narrowScreen = window.matchMedia("(max-width: 760px)");
+
+  function setMenu(open, returnFocus = false) {
+    menuToggle.setAttribute("aria-expanded", String(open));
+    menuToggle.querySelector(".menu-label").textContent = open ? "닫기" : "메뉴";
+    navigation.hidden = narrowScreen.matches && !open;
+    if (returnFocus) menuToggle.focus();
+  }
+
+  menuToggle.addEventListener("click", () => {
+    setMenu(menuToggle.getAttribute("aria-expanded") !== "true");
+  });
+
+  navigation.addEventListener("click", (event) => {
+    const link = event.target.closest("a");
+    if (!link) return;
+    setMenu(false);
+    const destination = document.querySelector(link.hash);
+    destination.setAttribute("tabindex", "-1");
+    destination.focus({ preventScroll: true });
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    if (menuToggle.getAttribute("aria-expanded") === "true") setMenu(false, true);
+  });
+
+  narrowScreen.addEventListener("change", () => setMenu(false));
+  setMenu(false);
+})();
+
+(() => {
+  const surface = document.querySelector("#experience-surface");
+  const canvas = document.querySelector("#sedimentCanvas");
+  const context = canvas.getContext("2d");
+  const motionButton = document.querySelector("#motion-toggle");
+  const clearButton = document.querySelector("#clear-scene");
+  const status = document.querySelector("#scene-status");
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const colors = ["#d1f568", "#a2b9f3", "#e8edf0", "#7f96a6"];
+  const particles = [];
+  const cursor = { x: 0, y: 0 };
+  let width = 0;
+  let height = 0;
+  let running = !reducedMotion.matches;
+  let visible = false;
+  let frame = 0;
+  let previousTime = 0;
+  let lastPointerTime = 0;
+
+  if (!context) {
+    motionButton.disabled = true;
+    clearButton.disabled = true;
+    status.textContent = "이 브라우저에서는 장면을 그릴 수 없습니다.";
+    return;
+  }
+
+  function draw() {
+    context.clearRect(0, 0, width, height);
+
+    // 배경 지층은 고정해 두어 움직임을 줄인 환경에서도 체험의 의미를 전한다.
+    for (let layer = 0; layer < 4; layer++) {
+      const baseline = height - 95 + layer * 22;
+      context.beginPath();
+      context.moveTo(0, height);
+      for (let x = 0; x <= width + 12; x += 12) {
+        const wave = Math.sin(x / 130 + layer * 1.2) * 14;
+        context.lineTo(x, baseline + wave);
+      }
+      context.lineTo(width, height);
+      context.closePath();
+      context.fillStyle = ["#2d3d61", "#344d84", "#355bd7", "#6483e4"][layer];
+      context.fill();
+    }
+
+    for (const particle of particles) {
+      context.beginPath();
+      context.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
+      context.fillStyle = particle.color;
+      context.fill();
+    }
+  }
+
+  function resize() {
+    const previousWidth = width;
+    const previousHeight = height;
+    width = surface.clientWidth;
+    height = surface.clientHeight;
+    const ratio = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(width * ratio);
+    canvas.height = Math.round(height * ratio);
+    context.setTransform(ratio, 0, 0, ratio, 0, 0);
+
+    // 회전·창 크기 변경으로 사용자가 남긴 장면을 지우지 않고 위치를 비례 조정한다.
+    if (previousWidth && previousHeight) {
+      for (const particle of particles) {
+        particle.x *= width / previousWidth;
+        particle.y *= height / previousHeight;
+        particle.floor *= height / previousHeight;
+      }
+      cursor.x *= width / previousWidth;
+      cursor.y *= height / previousHeight;
+    } else {
+      cursor.x = width / 2;
+      cursor.y = height / 2;
+    }
+    draw();
+  }
+
+  function addMoment(x, y, count = 5) {
+    surface.classList.add("has-moments");
+    for (let index = 0; index < count; index++) {
+      particles.push({
+        x: Math.max(4, Math.min(width - 4, x + (Math.random() - .5) * 25)),
+        y: Math.max(4, Math.min(height - 4, y + (Math.random() - .5) * 20)),
+        vx: (Math.random() - .5) * 8,
+        vy: 9 + Math.random() * 16,
+        radius: 1.5 + Math.random() * 3,
+        floor: height - 10 - Math.random() * 42,
+        settled: false,
+        color: colors[Math.floor(Math.random() * colors.length)]
+      });
+    }
+    if (particles.length > 420) particles.splice(0, particles.length - 420);
+    draw();
+  }
+
+  function animate(time) {
+    frame = 0;
+    const delta = previousTime ? Math.min((time - previousTime) / 1000, .05) : 0;
+    previousTime = time;
+
+    for (const particle of particles) {
+      if (particle.settled) continue;
+      particle.x = Math.max(4, Math.min(width - 4, particle.x + particle.vx * delta));
+      particle.y += particle.vy * delta;
+      if (particle.y >= particle.floor) {
+        particle.y = particle.floor;
+        particle.settled = true;
+      }
+    }
+    draw();
+    if (running && visible && !document.hidden) frame = requestAnimationFrame(animate);
+  }
+
+  function syncAnimation() {
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0;
+    previousTime = 0;
+    if (running && visible && !document.hidden) frame = requestAnimationFrame(animate);
+  }
+
+  function updateMotionButton() {
+    motionButton.setAttribute("aria-pressed", String(!running));
+    motionButton.replaceChildren();
+    motionButton.append(running ? "움직임 멈추기 " : "이어가기 ");
+    const symbol = document.createElement("span");
+    symbol.setAttribute("aria-hidden", "true");
+    symbol.textContent = running ? "Ⅱ" : "▷";
+    motionButton.append(symbol);
+  }
+
+  surface.addEventListener("pointerdown", (event) => {
+    if (event.pointerType === "mouse" && event.button !== 0) return;
+    const rect = surface.getBoundingClientRect();
+    cursor.x = event.clientX - rect.left;
+    cursor.y = event.clientY - rect.top;
+    addMoment(cursor.x, cursor.y, 12);
+  });
+
+  surface.addEventListener("pointermove", (event) => {
+    if (event.timeStamp - lastPointerTime < 35) return;
+    lastPointerTime = event.timeStamp;
+    const rect = surface.getBoundingClientRect();
+    cursor.x = event.clientX - rect.left;
+    cursor.y = event.clientY - rect.top;
+    addMoment(cursor.x, cursor.y);
+  });
+
+  surface.addEventListener("keydown", (event) => {
+    const directions = {
+      ArrowUp: [0, -18], ArrowDown: [0, 18],
+      ArrowLeft: [-18, 0], ArrowRight: [18, 0]
+    };
+    const direction = directions[event.key];
+    if (!direction) return;
+    event.preventDefault();
+    cursor.x = Math.max(12, Math.min(width - 12, cursor.x + direction[0]));
+    cursor.y = Math.max(12, Math.min(height - 12, cursor.y + direction[1]));
+    addMoment(cursor.x, cursor.y, 8);
+  });
+
+  motionButton.addEventListener("click", () => {
+    running = !running;
+    status.textContent = running ? "움직임을 이어갑니다." : "움직임을 멈췄습니다.";
+    updateMotionButton();
+    syncAnimation();
+  });
+
+  clearButton.addEventListener("click", () => {
+    particles.length = 0;
+    surface.classList.remove("has-moments");
+    status.textContent = "장면을 비웠습니다.";
+    draw();
+  });
+
+  reducedMotion.addEventListener("change", (event) => {
+    if (!event.matches) return;
+    running = false;
+    status.textContent = "기기의 움직임 줄이기 설정을 적용했습니다.";
+    updateMotionButton();
+    syncAnimation();
+  });
+
+  new ResizeObserver(resize).observe(surface);
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    syncAnimation();
+  }).observe(surface);
+  document.addEventListener("visibilitychange", syncAnimation);
+  resize();
+  updateMotionButton();
+  if (reducedMotion.matches) status.textContent = "움직임을 줄인 상태로 시작합니다.";
+})();
+
+</script>
+</body>
+</html>

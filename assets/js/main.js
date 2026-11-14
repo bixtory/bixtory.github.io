@@ -74,7 +74,7 @@
       }
       context.lineTo(width, height);
       context.closePath();
-      context.fillStyle = ["#344650", "#3d525b", "#4b6266", "#5a7471"][layer];
+      context.fillStyle = ["#2d3d61", "#344d84", "#355bd7", "#6483e4"][layer];
       context.fill();
     }
 
@@ -113,6 +113,7 @@
   }
 
   function addMoment(x, y, count = 5) {
+    surface.classList.add("has-moments");
     for (let index = 0; index < count; index++) {
       particles.push({
         x: Math.max(4, Math.min(width - 4, x + (Math.random() - .5) * 25)),
@@ -203,6 +204,7 @@
 
   clearButton.addEventListener("click", () => {
     particles.length = 0;
+    surface.classList.remove("has-moments");
     status.textContent = "장면을 비웠습니다.";
     draw();
   });

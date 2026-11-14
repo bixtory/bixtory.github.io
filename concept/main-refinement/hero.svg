@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 24 640 516" role="img" aria-labelledby="title">
+  <title id="title">파랑 b 심벌과 작은 장면이 겹쳐 쌓이는 이야기</title>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#355bd7" stroke-opacity=".07"/></pattern>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="20" stdDeviation="16" flood-color="#1f2933" flood-opacity=".12"/></filter>
+  </defs>
+  <ellipse cx="322" cy="277" rx="277" ry="221" fill="#e9eef7" transform="rotate(-12 322 277)"/>
+  <ellipse cx="322" cy="277" rx="277" ry="221" fill="url(#grid)" transform="rotate(-12 322 277)"/>
+  <g transform="rotate(12 367 246)"><rect x="235" y="91" width="272" height="332" rx="27" fill="#d1f568" stroke="#1f2933" stroke-width="2"/><path d="M264 125h70m-70 15h44" stroke="#355bd7" stroke-width="3" stroke-linecap="round"/></g>
+  <g transform="rotate(-2 302 249)"><rect x="151" y="89" width="303" height="340" rx="27" fill="#fff" stroke="#1f2933" stroke-width="2"/></g>
+  <g transform="rotate(-9 295 275)" filter="url(#shadow)">
+    <svg x="144" y="123" width="302" height="302" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="14" fill="#355bd7"/>
+      <path d="M19 13v35m0-12a12 12 0 1 1 12 12H19" fill="none" stroke="#f5f7fa" stroke-width="8" stroke-linecap="round"/>
+      <path d="M46 46h8v8h-8z" fill="#d1f568"/>
+    </svg>
+  </g>
+  <g transform="rotate(5 473 397)"><rect x="388" y="350" width="171" height="96" rx="22" fill="#f5f7fa" stroke="#1f2933" stroke-width="2"/><rect x="407" y="371" width="9" height="9" rx="1" fill="#355bd7"/><text x="429" y="381" fill="#1f2933" font-family="Inter, Noto Sans KR, Malgun Gothic, sans-serif" font-size="17" font-weight="700">한 장면씩,</text><text x="429" y="409" fill="#1f2933" font-family="Inter, Noto Sans KR, Malgun Gothic, sans-serif" font-size="17" font-weight="700">나답게.</text></g>
+  <g fill="none" stroke="#355bd7" stroke-width="2.5" stroke-linecap="round"><path d="M91 346v24h24"/><path d="M491 85h24v24"/></g>
+  <rect x="102" y="143" width="12" height="12" rx="2" fill="#d1f568"/>
+  <circle cx="535" cy="294" r="5" fill="#355bd7"/>
+</svg>
