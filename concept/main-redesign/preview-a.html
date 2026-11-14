@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#111719">
+  <title>Bixtory — 시간의 지층 · 시안 A</title>
+  <style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body { margin: 0; font-family: 'Inter', 'Noto Sans KR', 'Malgun Gothic', sans-serif; -webkit-font-smoothing: antialiased; }
+button, input { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
+button { color: inherit; }
+figure, h1, h2, h3, p { margin: 0; }
+img, canvas, svg { display: block; max-width: 100%; }
+p, h1, h2, h3 { word-break: keep-all; overflow-wrap: break-word; }
+::selection { background: var(--accent); color: var(--paper); }
+.preview-nav { position: relative; z-index: 10; display: flex; align-items: center; gap: 24px; padding: 0 4vw; min-height: 44px; border-bottom: 1px solid var(--line); font-size: 12px; letter-spacing: -.01em; }
+.preview-nav .preview-label { color: var(--muted); margin-right: auto; }
+.preview-nav a { display: inline-flex; align-items: center; min-height: 44px; gap: 6px; }
+.preview-nav a[aria-current='page'] { text-decoration: underline; text-underline-offset: 7px; text-decoration-color: var(--accent); }
+.preview-nav .original { color: var(--muted); margin-left: 12px; }
+.site-nav { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+.site-nav nav { display: flex; align-items: center; gap: 30px; }
+.site-nav nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; }
+.site-nav nav a:hover { color: var(--accent); }
+.brand { display: inline-flex; align-items: center; min-height: 52px; font-family: 'Inter', sans-serif; font-size: 34px; line-height: 1; font-weight: 600; letter-spacing: -2px; }
+.brand-mark { display: grid; gap: 3px; margin: 3px 12px 0 0; transform: skewY(-12deg); }
+.brand-mark i { display: block; width: 17px; height: 2px; background: currentColor; }
+.brand-mark i:nth-child(2) { width: 22px; }
+.brand-mark i:nth-child(3) { width: 14px; }
+.label { font-size: 12px; line-height: 1.6; letter-spacing: .07em; font-weight: 500; }
+.arrow-link { display: inline-flex; align-items: center; gap: 22px; min-height: 48px; border-bottom: 1px solid currentColor; font-size: 14px; }
+.arrow-link span { font-size: 22px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.skip-link { position: absolute; z-index: 30; top: -100px; left: 16px; padding: 12px 20px; background: var(--paper); color: var(--ink); }
+.skip-link:focus { top: 8px; }
+@media (max-width: 700px) {
+  .preview-nav { gap: 18px; padding-inline: 20px; }
+  .preview-nav .preview-label, .preview-nav .original { display: none; }
+  .preview-nav a { flex: 1; justify-content: center; }
+  .site-nav { gap: 14px; }
+  .site-nav nav { gap: 16px; }
+  .site-nav nav a { font-size: 12px; }
+  .brand { font-size: 28px; letter-spacing: -1.7px; }
+  .brand-mark { margin-right: 9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+</style>
+  <style>
+:root { --ink: #111719; --paper: #f1f3f1; --accent: #ec946e; --muted: #abb5b5; --line: #344044; }
+body { background: var(--ink); color: var(--paper); }
+.wrap { width: min(100% - 112px, 1320px); margin-inline: auto; }
+.preview-nav { background: #171e20; }
+.site-nav { padding-block: 23px; border-bottom: 1px solid var(--line); }
+.site-nav nav a:last-child { gap: 22px; }
+.strata-hero { position: relative; isolation: isolate; min-height: 680px; display: flex; flex-direction: column; }
+.hero-scene { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+.hero-scene:focus-visible { outline-offset: -7px; }
+.hero-scene canvas { width: 100%; height: 100%; }
+.hero-intro { display: grid; grid-template-columns: 1.4fr 1fr; gap: 50px; padding-top: 45px; pointer-events: none; }
+.hero-kicker { color: var(--accent); margin-bottom: 24px; }
+h1 { font-size: clamp(60px, 6vw, 92px); font-weight: 400; line-height: 1.22; letter-spacing: -.055em; }
+h1 > span { color: var(--accent); }
+.hero-description { padding-top: 48px; justify-self: end; max-width: 370px; }
+.short-rule { display: block; width: 34px; border-top: 1px solid var(--accent); margin-bottom: 23px; }
+.hero-description p { color: #c2cbca; font-size: 15px; line-height: 1.95; }
+.hero-description .arrow-link { margin-top: 24px; pointer-events: auto; }
+.hero-bottom { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-top: auto; padding-bottom: 30px; padding-top: 235px; pointer-events: none; }
+.scene-caption > p:first-child { font-size: 15px; margin-bottom: 8px; }
+#scene-help { color: var(--muted); font-size: 12px; line-height: 1.8; }
+.scene-tools { display: flex; gap: 18px; pointer-events: auto; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+.scene-tools button { min-height: 44px; padding: 8px 0; border: 0; border-bottom: 1px solid #657273; background: transparent; font-size: 12px; display: inline-flex; gap: 15px; align-items: center; }
+.scene-tools button:hover, .scene-tools button[aria-pressed='true'] { color: var(--accent); border-color: var(--accent); }
+.scene-tools button span { font-size: 18px; }
+.chapter-divider { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); padding-block: 20px; color: var(--muted); }
+.chapter-divider a { display: grid; place-items: center; min-width: 44px; min-height: 44px; font-size: 24px; color: var(--accent); }
+.philosophy { margin-top: 32px; padding-block: 110px 120px; background: var(--paper); color: var(--ink); }
+.philosophy-layout { display: grid; grid-template-columns: 1fr 2fr; gap: 50px; }
+.section-side .label { color: #666f6f; }
+.side-note { font-size: 13px; margin-top: 16px; color: #586364; }
+.time-mark { margin-top: 105px; width: 140px; display: flex; gap: 9px; align-items: end; height: 140px; }
+.time-mark i { width: 1px; height: 30%; background: #8d9999; transform: rotate(20deg); }
+.time-mark i:nth-child(2) { height: 42%; }.time-mark i:nth-child(3) { height: 57%; }.time-mark i:nth-child(4) { height: 69%; }.time-mark i:nth-child(5) { height: 82%; }.time-mark i:nth-child(6) { height: 93%; }.time-mark i:nth-child(7) { height: 100%; background: #9c492c; }
+.philosophy h2 { font-size: clamp(38px, 4.15vw, 60px); line-height: 1.5; font-weight: 400; letter-spacing: -.055em; }
+.philosophy h2 em { font-style: normal; color: #9c492c; }
+.philosophy .lead { margin-top: 43px; font-size: 21px; line-height: 1.9; }
+.body-columns { display: grid; grid-template-columns: 1.4fr 1fr; gap: 35px; margin-top: 35px; color: #586364; font-size: 14px; line-height: 1.95; }
+.principles { padding-block: 110px 120px; }
+.section-top { display: grid; grid-template-columns: 1fr 2fr; gap: 50px; align-items: start; margin-bottom: 65px; }
+.section-top .label { color: var(--muted); padding-top: 13px; }
+.section-top h2 { font-size: clamp(34px, 3.2vw, 46px); font-weight: 400; letter-spacing: -.045em; line-height: 1.5; }
+.principle-list article { display: grid; grid-template-columns: 60px 1fr 1.45fr 100px; align-items: start; gap: 24px; border-top: 1px solid var(--line); padding-block: 30px 34px; }
+.principle-number { font-size: 13px; color: var(--accent); padding-top: 6px; }
+.principle-list h3 { font-size: 25px; font-weight: 400; letter-spacing: -.04em; }
+.principle-list p { color: var(--muted); font-size: 14px; line-height: 1.9; }
+.principle-en { color: #abb5b5; font-size: 11px; letter-spacing: .07em; text-align: right; padding-top: 6px; }
+.trust { background: #1c2427; padding-block: 85px 100px; }
+.trust > .wrap > .label { color: var(--accent); }
+.trust-heading { display: flex; justify-content: space-between; align-items: end; gap: 50px; margin-top: 35px; }
+.trust-heading h2 { font-size: clamp(34px, 3.4vw, 48px); font-weight: 400; letter-spacing: -.045em; line-height: 1.5; }
+.trust-heading p { font-size: 14px; line-height: 1.95; color: var(--muted); padding-bottom: 8px; }
+.promises { display: grid; grid-template-columns: 1fr 1fr 1.15fr; gap: 45px; list-style: none; padding: 0; margin: 65px 0 0; }
+.promises li { border-top: 1px solid #526062; padding-top: 24px; font-size: 18px; line-height: 1.9; word-break: keep-all; }
+.promises li > span { display: block; font-size: 11px; color: var(--accent); margin-bottom: 18px; }
+.site-footer { padding-top: 90px; padding-bottom: 34px; }
+.footer-statement { display: grid; grid-template-columns: 1fr 2fr; gap: 25px 50px; }
+.footer-statement > .label { color: var(--muted); padding-top: 10px; }
+.footer-statement > p:not(.label) { font-size: clamp(26px, 2.8vw, 40px); line-height: 1.6; font-weight: 400; letter-spacing: -.04em; }
+.footer-statement > p > span { color: var(--accent); }
+.footer-statement .arrow-link { grid-column: 2; justify-self: start; margin-top: 4px; }
+.footer-bottom { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-top: 110px; border-top: 1px solid var(--line); padding-top: 30px; }
+.footer-brand { font-size: clamp(70px, 12vw, 180px); line-height: .94; letter-spacing: -.075em; font-weight: 500; }
+.footer-bottom > p { color: var(--muted); font-size: 12px; line-height: 2; text-align: right; }
+.footer-bottom > p span { display: inline-block; padding-top: 10px; }
+@media (min-width: 1550px) { .strata-hero { min-height: 760px; } .hero-bottom { padding-top: 280px; } }
+@media (max-width: 1000px) {
+ .wrap { width: calc(100% - 72px); }
+ .hero-intro { grid-template-columns: 1.2fr 1fr; gap: 28px; }
+ .hero-description { padding-top: 42px; }.wide-break { display: none; }
+ .hero-description p { font-size: 14px; }.hero-bottom { padding-top: 245px; }
+ .scene-tools { gap: 14px; max-width: 330px; }
+ .philosophy-layout, .section-top, .footer-statement { grid-template-columns: .7fr 2fr; gap: 36px; }
+ .body-columns { grid-template-columns: 1fr; gap: 20px; }
+ .principle-list article { grid-template-columns: 40px 1fr 1.5fr; gap: 20px; }
+ .principle-en { display: none; }.promises { gap: 24px; }
+}
+@media (max-width: 700px) {
+ .wrap { width: calc(100% - 40px); }.site-nav { padding-block: 14px; }
+ .site-nav nav a:last-child { gap: 8px; }
+ .strata-hero { min-height: 765px; }
+ .hero-intro { display: block; padding-top: 35px; }
+ .hero-kicker { font-size: 11px; margin-bottom: 24px; }
+ h1 { font-size: clamp(46px, 11.8vw, 70px); line-height: 1.3; }
+ .hero-description { padding-top: 24px; max-width: 300px; }
+ .short-rule { display: none; }.hero-description p { font-size: 13px; line-height: 1.9; }
+ .hero-description .arrow-link { margin-top: 12px; font-size: 13px; min-height: 42px; }
+ .hero-bottom { padding-top: 230px; padding-bottom: 24px; display: block; }
+ .scene-caption > p:first-child { font-size: 13px; } #scene-help { font-size: 11px; }
+ .scene-tools { justify-content: flex-start; margin-top: 16px; max-width: none; gap: 18px; }
+ .scene-tools button { font-size: 11px; gap: 8px; }
+ .chapter-divider { padding-block: 12px; }.chapter-divider .label { font-size: 11px; max-width: 240px; }
+ .philosophy { margin-top: 20px; padding-block: 60px 65px; }
+ .philosophy-layout, .section-top, .footer-statement { grid-template-columns: 1fr; gap: 30px; }
+ .section-side { display: flex; align-items: center; gap: 16px; justify-content: space-between; }
+ .section-side .label { font-size: 11px; }.side-note { font-size: 11px; margin-top: 0; }.time-mark { display: none; }
+ .philosophy h2 { font-size: 36px; line-height: 1.5; }
+ .philosophy .lead { font-size: 18px; margin-top: 30px; }
+ .body-columns { font-size: 13px; margin-top: 24px; gap: 20px; }
+ .principles { padding-block: 60px 65px; }.section-top { gap: 23px; margin-bottom: 32px; }
+ .section-top .label { padding-top: 0; font-size: 11px; }.section-top h2 { font-size: 32px; }
+ .principle-list article { grid-template-columns: 30px 1fr; gap: 12px 18px; padding-block: 24px; }
+ .principle-number { grid-row: 1 / span 2; }.principle-list h3 { font-size: 22px; }.principle-list p { grid-column: 2; font-size: 13px; }
+ .trust { padding-block: 55px 60px; }.trust-heading { display: block; margin-top: 25px; }
+ .trust-heading h2 { font-size: 32px; }.trust-heading p { margin-top: 22px; font-size: 13px; }
+ .promises { grid-template-columns: 1fr; gap: 24px; margin-top: 32px; }
+ .promises li { font-size: 17px; padding-top: 18px; }.promises li > span { margin-bottom: 10px; }
+ .site-footer { padding-top: 60px; }.footer-statement { gap: 24px; }
+ .footer-statement > p:not(.label) { font-size: 27px; }.footer-statement .arrow-link { grid-column: 1; }
+ .footer-bottom { margin-top: 65px; display: block; padding-top: 25px; }
+ .footer-brand { font-size: 100px; }.footer-bottom > p { text-align: left; margin-top: 26px; }
+}
+
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <aside class="preview-nav" aria-label="메인 페이지 디자인 시안 비교">
+    <span class="preview-label">BIXTORY / 메인 리디자인</span>
+    <a href="preview-a.html" aria-current="page">A — 시간의 지층</a>
+    <a href="preview-b.html">B — 장면의 아카이브</a>
+    <a class="original" href="../../index.html">현재 페이지 ↗</a>
+  </aside>
+  <header class="site-nav wrap">
+    <a class="brand" href="#top" aria-label="Bixtory 처음으로"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>bixtory</a>
+    <nav aria-label="주 메뉴"><a href="#philosophy">우리의 생각</a><a href="#trust">지키는 약속 <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="strata-hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-scene" id="strata-scene" tabindex="0" role="group" aria-label="움직임으로 흔적을 더하는 시간의 지층" aria-describedby="scene-help" aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight Enter">
+        <canvas id="strata-canvas" aria-hidden="true"></canvas>
+      </div>
+      <div class="hero-intro wrap">
+        <div><p class="label hero-kicker">SMALL MOMENTS. BIG STORY.</p><h1 id="hero-title">시간이 쌓이는<br><span>기술.</span></h1></div>
+        <div class="hero-description"><span class="short-rule" aria-hidden="true"></span><p>디지털 위에 사람의 일상이 자연스럽게 쌓여,<br class="wide-break"> 시간이 지나서 의미가 커지는 브랜드.</p><a class="arrow-link" href="#philosophy">Bixtory 알아보기 <span aria-hidden="true">↓</span></a></div>
+      </div>
+      <div class="hero-bottom wrap">
+        <div class="scene-caption"><p>당신의 움직임도, 하나의 흔적.</p><p id="scene-help">화면에 손을 대거나 움직여 보세요.<br>키보드는 장면에서 방향키 또는 Enter를 누르세요.</p></div>
+        <div class="scene-tools"><button type="button" id="add-trace">흔적 남기기 <span aria-hidden="true">＋</span></button><button type="button" id="pause-scene" aria-pressed="false">움직임 멈추기 <span aria-hidden="true">Ⅱ</span></button><button type="button" id="clear-scene">흔적 비우기 <span aria-hidden="true">↺</span></button></div>
+      </div>
+      <p id="scene-status" class="sr-only" role="status" aria-live="polite"></p>
+    </section>
+    <div class="chapter-divider wrap"><span class="label">일상에서 시작해, 시간으로 이어지는 이야기.</span><a href="#philosophy" aria-label="우리의 생각으로 내려가기">↓</a></div>
+    <section class="philosophy" id="philosophy" aria-labelledby="philosophy-title">
+      <div class="wrap philosophy-layout">
+        <div class="section-side"><p class="label">01 / OUR PHILOSOPHY</p><p class="side-note">우리가 바라보는 일상</p><div class="time-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="philosophy-copy"><h2 id="philosophy-title">매일의 선택이,<br>나라는 <em>이야기로.</em></h2><p class="lead">사람은 스토리를 쓰지 않습니다.<br>매일 선택하며 살아갑니다.</p><div class="body-columns"><p>하루는 작지만, 시간은 거짓말하지 않습니다.<br>Bixtory는 지금의 행동이 아니라,<br>시간이 지나서 드러나는 의미를 믿습니다.</p><p>의식하지 않아도 쌓이는 역사.<br>그것이 Bixtory입니다.</p></div></div>
+      </div>
+    </section>
+    <section class="principles wrap" id="principles" aria-labelledby="principles-title">
+      <div class="section-top"><p class="label">02 / OUR PRINCIPLES</p><h2 id="principles-title">오래 남을 것을<br>선택합니다.</h2></div>
+      <div class="principle-list">
+        <article><span class="principle-number">01</span><h3>자연스러움</h3><p>일상 속에서 자연스럽게 사용되는가?<br>사용자를 기록 행위로 억지로 끌어들이지 않습니다.</p><span class="principle-en">NATURAL</span></article>
+        <article><span class="principle-number">02</span><h3>시간의 가치</h3><p>지금 좋아 보이는 것보다,<br>시간이 지난 뒤 더 의미가 커지는 것을 선택합니다.</p><span class="principle-en">TIME</span></article>
+        <article><span class="principle-number">03</span><h3>비개입</h3><p>사람의 맥락과 시간을 훼손하지 않습니다.<br>설명하지 않아도 남고, 의식하지 않아도 쌓입니다.</p><span class="principle-en">QUIET</span></article>
+        <article><span class="principle-number">04</span><h3>서사 대신 장면</h3><p>만들어진 세계관이 아닌,<br>사용자의 경험의 흐름이 곧 브랜드의 역사가 됩니다.</p><span class="principle-en">MOMENTS</span></article>
+      </div>
+    </section>
+    <section class="trust" id="trust" aria-labelledby="trust-title"><div class="wrap">
+      <p class="label">03 / BUILT ON TRUST</p>
+      <div class="trust-heading"><h2 id="trust-title">기술은 투명하게.<br>경험은 조용하게.</h2><p>Bixtory의 경험이 조용할 수 있는 이유는<br>신뢰가 전제되어 있기 때문입니다.</p></div>
+      <ul class="promises"><li><span aria-hidden="true">01 —</span>우리는 사용자를<br>감시하지 않습니다.</li><li><span aria-hidden="true">02 —</span>데이터는 사용자의<br>‘시간’에 속합니다.</li><li><span aria-hidden="true">03 —</span>수집은 최소화하고,<br>보존과 해석의 책임을 집니다.</li></ul>
+    </div></section>
+  </main>
+  <footer class="site-footer wrap"><div class="footer-statement"><p class="label">THE BIXTORY MANIFESTO</p><p>커지지 않아도 됩니다.<br>대신, <span>오래 남아야 합니다.</span></p><a class="arrow-link" href="#top">다시, 작은 흔적부터 <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><a class="footer-brand" href="#top">bixtory</a><p>작은 일상이, 큰 이야기가 되도록.<br><span>© 2026 Bixtory.</span></p></div></footer>
+<script>
+(() => {
+  const surface = document.querySelector('#strata-scene');
+  const canvas = document.querySelector('#strata-canvas');
+  const context = canvas.getContext('2d');
+  const addButton = document.querySelector('#add-trace');
+  const pauseButton = document.querySelector('#pause-scene');
+  const clearButton = document.querySelector('#clear-scene');
+  const status = document.querySelector('#scene-status');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const background = document.createElement('canvas');
+  const backgroundContext = background.getContext('2d');
+  const traces = [];
+  let width = 1;
+  let height = 1;
+  let frame = 0;
+  let paused = reducedMotion.matches;
+  let visible = true;
+  let lastFrame = 0;
+  let lastInput = -Infinity;
+  let elapsed = 0;
+  let cursor = { x: .58, y: .57 };
+
+  if (!context || !backgroundContext) {
+    addButton.disabled = pauseButton.disabled = clearButton.disabled = true;
+    status.textContent = '이 브라우저에서는 장면을 그릴 수 없습니다.';
+    return;
+  }
+
+  function contour(x, layer) {
+    const mobile = width < 700;
+    const ridge = Math.exp(-Math.pow((x - .59) / .32, 2));
+    const spread = mobile ? .24 : .34;
+    return (mobile ? .77 : .80) - ridge * (mobile ? .12 : .23)
+      + (layer - .5) * spread
+      + Math.sin(x * 8.6 + layer * 5.2) * .025
+      + Math.sin(x * 21 - layer * 8) * .005;
+  }
+
+  function paintBackground() {
+    backgroundContext.clearRect(0, 0, width, height);
+    backgroundContext.fillStyle = '#111719';
+    backgroundContext.fillRect(0, 0, width, height);
+    const layers = width < 700 ? 90 : 138;
+    for (let index = 0; index < layers; index++) {
+      const layer = index / layers;
+      const warm = index > layers * .36 && index < layers * .67;
+      backgroundContext.strokeStyle = warm ? '#d8916f' : '#899c9c';
+      backgroundContext.lineWidth = warm && index % 4 === 0 ? 1 : .65;
+      backgroundContext.globalAlpha = warm ? .47 : .25;
+      backgroundContext.beginPath();
+      for (let step = 0; step <= 220; step++) {
+        const x = step / 220;
+        const y = contour(x, layer) * height;
+        if (!step) backgroundContext.moveTo(x * width, y);
+        else backgroundContext.lineTo(x * width, y);
+      }
+      backgroundContext.stroke();
+    }
+    // 하단 안내 뒤에서는 선을 서서히 약하게 해 조작 문구의 판독을 유지한다.
+    const veil = backgroundContext.createLinearGradient(0, height * .78, 0, height * .95);
+    veil.addColorStop(0, 'rgba(17,23,25,0)');
+    veil.addColorStop(1, '#111719');
+    backgroundContext.globalAlpha = 1;
+    backgroundContext.fillStyle = veil;
+    backgroundContext.fillRect(0, height * .78, width, height * .22);
+  }
+
+  function draw() {
+    context.clearRect(0, 0, width, height);
+    context.drawImage(background, 0, 0, width, height);
+    let moving = false;
+    for (const trace of traces) {
+      const progress = Math.min(1, (elapsed - trace.started) / trace.duration);
+      const t = reducedMotion.matches ? 1 : progress;
+      const eased = 1 - Math.pow(1 - t, 3);
+      const x = (trace.x + (trace.targetX - trace.x) * eased) * width;
+      const y = (trace.y + (trace.targetY - trace.y) * eased) * height;
+      if (t < 1) moving = true;
+      context.beginPath();
+      context.arc(x, y, trace.radius, 0, Math.PI * 2);
+      context.fillStyle = trace.color;
+      context.fill();
+      if (t === 1) {
+        context.strokeStyle = trace.color;
+        context.globalAlpha = .45;
+        context.lineWidth = .7;
+        context.beginPath();
+        context.moveTo(x - 7, y + 2);
+        context.lineTo(x + 10, y - 2);
+        context.stroke();
+        context.globalAlpha = 1;
+      }
+    }
+    return moving;
+  }
+
+  function animate(time) {
+    frame = 0;
+    if (paused || !visible || document.hidden) { lastFrame = 0; return; }
+    if (lastFrame) elapsed += Math.min(time - lastFrame, 60);
+    lastFrame = time;
+    if (draw()) frame = requestAnimationFrame(animate);
+    else lastFrame = 0;
+  }
+
+  function start() {
+    if (!frame && !paused && visible && !document.hidden) frame = requestAnimationFrame(animate);
+  }
+
+  function addTrace(x, y, count = 8) {
+    cursor = { x: Math.max(.02, Math.min(.98, x)), y: Math.max(.12, Math.min(.85, y)) };
+    for (let index = 0; index < count; index++) {
+      const targetX = Math.max(.02, Math.min(.98, cursor.x + (Math.random() - .5) * .14));
+      const layer = .27 + Math.random() * .42;
+      const duration = 1100 + Math.random() * 900;
+      traces.push({
+        x: cursor.x + (Math.random() - .5) * .025,
+        y: cursor.y + (Math.random() - .5) * .025,
+        targetX,
+        targetY: contour(targetX, layer),
+        layer,
+        started: paused || reducedMotion.matches ? elapsed - duration : elapsed,
+        duration,
+        radius: .9 + Math.random() * 1.3,
+        color: index % 3 ? '#eea17d' : '#e7e9df'
+      });
+    }
+    if (traces.length > 240) traces.splice(0, traces.length - 240);
+    // 정지 중 새 입력은 즉시 남기고, 이전에 멈춘 흔적의 위치는 유지한다.
+    draw();
+    start();
+    status.textContent = '흔적이 장면에 더해졌습니다.';
+  }
+
+  function resize() {
+    width = surface.clientWidth;
+    height = surface.clientHeight;
+    const ratio = Math.min(window.devicePixelRatio || 1, 2);
+    for (const target of [canvas, background]) {
+      target.width = Math.round(width * ratio);
+      target.height = Math.round(height * ratio);
+    }
+    context.setTransform(ratio, 0, 0, ratio, 0, 0);
+    backgroundContext.setTransform(ratio, 0, 0, ratio, 0, 0);
+    // 폭이 달라져도 이미 남긴 흔적은 같은 가로 위치의 지층에 연결한다.
+    for (const trace of traces) trace.targetY = contour(trace.targetX, trace.layer);
+    paintBackground();
+    draw();
+  }
+
+  surface.addEventListener('pointerdown', event => {
+    if (event.pointerType === 'mouse' && event.button !== 0) return;
+    const rect = surface.getBoundingClientRect();
+    addTrace((event.clientX - rect.left) / width, (event.clientY - rect.top) / height, 12);
+  });
+  surface.addEventListener('pointermove', event => {
+    if (event.timeStamp - lastInput < 90) return;
+    lastInput = event.timeStamp;
+    const rect = surface.getBoundingClientRect();
+    addTrace((event.clientX - rect.left) / width, (event.clientY - rect.top) / height, 3);
+  });
+  surface.addEventListener('keydown', event => {
+    const directions = { ArrowUp: [0, -.04], ArrowDown: [0, .04], ArrowLeft: [-.04, 0], ArrowRight: [.04, 0], Enter: [0, 0] };
+    if (!directions[event.key]) return;
+    event.preventDefault();
+    addTrace(cursor.x + directions[event.key][0], cursor.y + directions[event.key][1]);
+  });
+  addButton.addEventListener('click', () => addTrace(.3 + Math.random() * .4, width < 700 ? .55 : .48, 18));
+  pauseButton.addEventListener('click', () => {
+    paused = !paused;
+    pauseButton.setAttribute('aria-pressed', String(paused));
+    pauseButton.innerHTML = paused ? '움직임 이어가기 <span aria-hidden="true">▷</span>' : '움직임 멈추기 <span aria-hidden="true">Ⅱ</span>';
+    status.textContent = paused ? '움직임을 멈췄습니다.' : '움직임을 이어갑니다.';
+    if (paused) { cancelAnimationFrame(frame); frame = 0; lastFrame = 0; }
+    else start();
+  });
+  clearButton.addEventListener('click', () => {
+    traces.length = 0;
+    cancelAnimationFrame(frame); frame = 0; lastFrame = 0;
+    draw();
+    status.textContent = '새로 남긴 흔적을 비웠습니다.';
+  });
+  reducedMotion.addEventListener('change', event => {
+    if (!event.matches) return;
+    paused = true;
+    pauseButton.setAttribute('aria-pressed', 'true');
+    pauseButton.innerHTML = '움직임 이어가기 <span aria-hidden="true">▷</span>';
+    for (const trace of traces) trace.started = elapsed - trace.duration;
+    cancelAnimationFrame(frame); frame = 0; lastFrame = 0;
+    draw();
+    status.textContent = '움직임을 줄인 상태로 표시합니다.';
+  });
+  new ResizeObserver(resize).observe(surface);
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    if (visible) start();
+    else { cancelAnimationFrame(frame); frame = 0; lastFrame = 0; }
+  }).observe(surface);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) { cancelAnimationFrame(frame); frame = 0; lastFrame = 0; }
+    else start();
+  });
+  if (paused) {
+    pauseButton.setAttribute('aria-pressed', 'true');
+    pauseButton.innerHTML = '움직임 이어가기 <span aria-hidden="true">▷</span>';
+  }
+  resize();
+})();
+
+</script>
+</body>
+</html>

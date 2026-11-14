@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#111719">
+  <title>Bixtory — 시간의 지층 · 시안 A</title>
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="strata.css">
+  <script src="strata.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <aside class="preview-nav" aria-label="메인 페이지 디자인 시안 비교">
+    <span class="preview-label">BIXTORY / 메인 리디자인</span>
+    <a href="strata.html" aria-current="page">A — 시간의 지층</a>
+    <a href="archive.html">B — 장면의 아카이브</a>
+    <a class="original" href="../../index.html">현재 페이지 ↗</a>
+  </aside>
+  <header class="site-nav wrap">
+    <a class="brand" href="#top" aria-label="Bixtory 처음으로"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>bixtory</a>
+    <nav aria-label="주 메뉴"><a href="#philosophy">우리의 생각</a><a href="#trust">지키는 약속 <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="strata-hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-scene" id="strata-scene" tabindex="0" role="group" aria-label="움직임으로 흔적을 더하는 시간의 지층" aria-describedby="scene-help" aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight Enter">
+        <canvas id="strata-canvas" aria-hidden="true"></canvas>
+      </div>
+      <div class="hero-intro wrap">
+        <div><p class="label hero-kicker">SMALL MOMENTS. BIG STORY.</p><h1 id="hero-title">시간이 쌓이는<br><span>기술.</span></h1></div>
+        <div class="hero-description"><span class="short-rule" aria-hidden="true"></span><p>디지털 위에 사람의 일상이 자연스럽게 쌓여,<br class="wide-break"> 시간이 지나서 의미가 커지는 브랜드.</p><a class="arrow-link" href="#philosophy">Bixtory 알아보기 <span aria-hidden="true">↓</span></a></div>
+      </div>
+      <div class="hero-bottom wrap">
+        <div class="scene-caption"><p>당신의 움직임도, 하나의 흔적.</p><p id="scene-help">화면에 손을 대거나 움직여 보세요.<br>키보드는 장면에서 방향키 또는 Enter를 누르세요.</p></div>
+        <div class="scene-tools"><button type="button" id="add-trace">흔적 남기기 <span aria-hidden="true">＋</span></button><button type="button" id="pause-scene" aria-pressed="false">움직임 멈추기 <span aria-hidden="true">Ⅱ</span></button><button type="button" id="clear-scene">흔적 비우기 <span aria-hidden="true">↺</span></button></div>
+      </div>
+      <p id="scene-status" class="sr-only" role="status" aria-live="polite"></p>
+    </section>
+    <div class="chapter-divider wrap"><span class="label">일상에서 시작해, 시간으로 이어지는 이야기.</span><a href="#philosophy" aria-label="우리의 생각으로 내려가기">↓</a></div>
+    <section class="philosophy" id="philosophy" aria-labelledby="philosophy-title">
+      <div class="wrap philosophy-layout">
+        <div class="section-side"><p class="label">01 / OUR PHILOSOPHY</p><p class="side-note">우리가 바라보는 일상</p><div class="time-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="philosophy-copy"><h2 id="philosophy-title">매일의 선택이,<br>나라는 <em>이야기로.</em></h2><p class="lead">사람은 스토리를 쓰지 않습니다.<br>매일 선택하며 살아갑니다.</p><div class="body-columns"><p>하루는 작지만, 시간은 거짓말하지 않습니다.<br>Bixtory는 지금의 행동이 아니라,<br>시간이 지나서 드러나는 의미를 믿습니다.</p><p>의식하지 않아도 쌓이는 역사.<br>그것이 Bixtory입니다.</p></div></div>
+      </div>
+    </section>
+    <section class="principles wrap" id="principles" aria-labelledby="principles-title">
+      <div class="section-top"><p class="label">02 / OUR PRINCIPLES</p><h2 id="principles-title">오래 남을 것을<br>선택합니다.</h2></div>
+      <div class="principle-list">
+        <article><span class="principle-number">01</span><h3>자연스러움</h3><p>일상 속에서 자연스럽게 사용되는가?<br>사용자를 기록 행위로 억지로 끌어들이지 않습니다.</p><span class="principle-en">NATURAL</span></article>
+        <article><span class="principle-number">02</span><h3>시간의 가치</h3><p>지금 좋아 보이는 것보다,<br>시간이 지난 뒤 더 의미가 커지는 것을 선택합니다.</p><span class="principle-en">TIME</span></article>
+        <article><span class="principle-number">03</span><h3>비개입</h3><p>사람의 맥락과 시간을 훼손하지 않습니다.<br>설명하지 않아도 남고, 의식하지 않아도 쌓입니다.</p><span class="principle-en">QUIET</span></article>
+        <article><span class="principle-number">04</span><h3>서사 대신 장면</h3><p>만들어진 세계관이 아닌,<br>사용자의 경험의 흐름이 곧 브랜드의 역사가 됩니다.</p><span class="principle-en">MOMENTS</span></article>
+      </div>
+    </section>
+    <section class="trust" id="trust" aria-labelledby="trust-title"><div class="wrap">
+      <p class="label">03 / BUILT ON TRUST</p>
+      <div class="trust-heading"><h2 id="trust-title">기술은 투명하게.<br>경험은 조용하게.</h2><p>Bixtory의 경험이 조용할 수 있는 이유는<br>신뢰가 전제되어 있기 때문입니다.</p></div>
+      <ul class="promises"><li><span aria-hidden="true">01 —</span>우리는 사용자를<br>감시하지 않습니다.</li><li><span aria-hidden="true">02 —</span>데이터는 사용자의<br>‘시간’에 속합니다.</li><li><span aria-hidden="true">03 —</span>수집은 최소화하고,<br>보존과 해석의 책임을 집니다.</li></ul>
+    </div></section>
+  </main>
+  <footer class="site-footer wrap"><div class="footer-statement"><p class="label">THE BIXTORY MANIFESTO</p><p>커지지 않아도 됩니다.<br>대신, <span>오래 남아야 합니다.</span></p><a class="arrow-link" href="#top">다시, 작은 흔적부터 <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><a class="footer-brand" href="#top">bixtory</a><p>작은 일상이, 큰 이야기가 되도록.<br><span>© 2026 Bixtory.</span></p></div></footer>
+</body>
+</html>
