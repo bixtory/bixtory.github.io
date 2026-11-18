@@ -4,290 +4,185 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f7fa">
-  <meta name="description"
-    content="디지털 위에 사람의 일상이 자연스럽게 쌓여, 시간이 지나서 의미가 커지는 브랜드. Bixtory.">
+  <meta name="description" content="디지털 위에 사람의 일상이 자연스럽게 쌓여, 시간이 지나서 의미가 커지는 브랜드. Bixtory.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Bixtory — 시간이 쌓이는 기술">
-  <meta property="og:description"
-    content="작은 일상이 쌓여, 당신만의 큰 이야기가 되도록.">
+  <meta property="og:description" content="작은 일상이 쌓여, 당신만의 큰 이야기가 되도록.">
   <meta property="og:url" content="https://bixtory.com/">
   <title>Bixtory — 시간이 쌓이는 기술</title>
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <link rel="canonical" href="https://bixtory.com/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Noto+Sans+KR:wght@400;500;600;700;800;900&amp;display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Noto+Sans+KR:wght@400;600;700;800;900&amp;display=swap"
+    rel="stylesheet" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="./assets/css/main.css">
+  <link rel="stylesheet" href="./assets/css/book.css">
   <script src="./assets/js/main.js" defer></script>
+  <script src="./assets/js/book.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">본문 바로가기</a>
   <header class="site-header">
-    <a class="wordmark" href="#top" aria-label="Bixtory 처음으로">
-      <img class="wordmark-icon" src="./assets/favicon.svg" alt="" width="36" height="36">
-      <span class="wordmark-name">bixtory<span class="brand-dot" aria-hidden="true"></span></span>
-    </a>
-    <button class="menu-toggle" type="button" aria-expanded="false"
-      aria-controls="site-navigation">
-      <span class="menu-label">메뉴</span>
-      <span class="menu-lines" aria-hidden="true"></span>
-    </button>
-    <nav class="site-navigation" id="site-navigation" aria-label="주 메뉴">
-      <a href="#philosophy">우리의 생각</a>
-      <a href="#principles">선택의 기준</a>
-      <a href="#trust">지키는 약속</a>
-    </nav>
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="Bixtory 처음으로">
+        <img src="./assets/favicon.svg" alt="" width="31" height="31">bixtory
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false">
+        <span class="menu-label">메뉴</span><span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav id="site-navigation" aria-label="주 메뉴">
+        <a href="#philosophy">우리의 생각</a>
+        <a href="#principles">선택의 기준</a>
+        <a href="#trust">지키는 약속</a>
+        <a class="nav-action" href="#experience">직접 느껴보기</a>
+      </nav>
+    </div>
   </header>
+  <div class="book-stage">
   <main id="main">
-    <section class="hero section-wrap" id="top" aria-labelledby="hero-title">
-      <div class="hero-topline">
-        <p class="eyebrow"><span class="status-dot"></span> BIG + STORY</p>
-        <p class="hero-note">작은 일상에서 시작하는 큰 이야기</p>
+    <section id="top" class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span class="stack-symbol" aria-hidden="true"></span> BIG + STORY</p>
+        <h1 id="hero-title">시간이<br>쌓이는 기술<span class="period">.</span></h1>
+        <p class="hero-description">디지털 위에 사람의 일상이 자연스럽게 쌓여,<br>시간이 지나서 의미가 커지는 브랜드.</p>
+        <a class="button-primary" href="#philosophy">브랜드 이야기 <span aria-hidden="true">↓</span></a>
       </div>
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <h1 id="hero-title">시간이 쌓이는<br><span>기술.</span><span class="hero-square" aria-hidden="true"></span></h1>
-          <p class="hero-description">
-            디지털 위에 사람의 일상이 자연스럽게 쌓여,<br class="desktop-break">
-            시간이 지나서 의미가 커지는 브랜드.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#experience">직접 느껴보기 <span aria-hidden="true">↓</span></a>
+      <div class="archive" role="region" aria-label="일상의 장면 아카이브">
+        <div class="archive-stage">
+          <div class="album">
+            <div class="back-print" aria-hidden="true"></div>
+            <div class="lime-sheet" aria-hidden="true"></div>
+            <figure class="print">
+              <div class="print-head"><span>BIXTORY ARCHIVE</span><span class="registration" aria-hidden="true">⊕</span></div>
+              <div class="photo">
+                <img src="./assets/images/archive-window.webp" width="1122" height="1402"
+                  alt="빗방울 맺힌 창가에 놓인 물잔" fetchpriority="high">
+                <img src="./assets/images/archive-street.webp" width="1536" height="1024"
+                  alt="비가 그친 골목의 젖은 길을 걷는 사람" hidden>
+              </div>
+              <figcaption><span class="print-number">FIG. 01</span><span class="print-title">창가에 머문 아침</span></figcaption>
+            </figure>
+            <div class="seal" aria-hidden="true"><span></span><i></i></div>
           </div>
         </div>
-        <div class="hero-art">
-          <svg class="brand-story-art" xmlns="http://www.w3.org/2000/svg" viewBox="0 24 640 516" role="img" aria-labelledby="title">
-  <title id="title">파랑 b 심벌과 작은 장면이 겹쳐 쌓이는 이야기</title>
-  <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#355bd7" stroke-opacity=".07"/></pattern>
-    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="20" stdDeviation="16" flood-color="#1f2933" flood-opacity=".12"/></filter>
-  </defs>
-  <ellipse cx="322" cy="277" rx="277" ry="221" fill="#e9eef7" transform="rotate(-12 322 277)"/>
-  <ellipse cx="322" cy="277" rx="277" ry="221" fill="url(#grid)" transform="rotate(-12 322 277)"/>
-  <g transform="rotate(12 367 246)"><rect x="235" y="91" width="272" height="332" rx="27" fill="#d1f568" stroke="#1f2933" stroke-width="2"/><path d="M264 125h70m-70 15h44" stroke="#355bd7" stroke-width="3" stroke-linecap="round"/></g>
-  <g transform="rotate(-2 302 249)"><rect x="151" y="89" width="303" height="340" rx="27" fill="#fff" stroke="#1f2933" stroke-width="2"/></g>
-  <g transform="rotate(-9 295 275)" filter="url(#shadow)">
-    <svg x="144" y="123" width="302" height="302" viewBox="0 0 64 64">
-      <rect width="64" height="64" rx="14" fill="#355bd7"/>
-      <path d="M19 13v35m0-12a12 12 0 1 1 12 12H19" fill="none" stroke="#f5f7fa" stroke-width="8" stroke-linecap="round"/>
-      <path d="M46 46h8v8h-8z" fill="#d1f568"/>
-    </svg>
-  </g>
-  <g transform="rotate(5 473 397)"><rect x="388" y="350" width="171" height="96" rx="22" fill="#f5f7fa" stroke="#1f2933" stroke-width="2"/><rect x="407" y="371" width="9" height="9" rx="1" fill="#355bd7"/><text x="429" y="381" fill="#1f2933" font-family="Inter, Noto Sans KR, Malgun Gothic, sans-serif" font-size="17" font-weight="700">한 장면씩,</text><text x="429" y="409" fill="#1f2933" font-family="Inter, Noto Sans KR, Malgun Gothic, sans-serif" font-size="17" font-weight="700">나답게.</text></g>
-  <g fill="none" stroke="#355bd7" stroke-width="2.5" stroke-linecap="round"><path d="M91 346v24h24"/><path d="M491 85h24v24"/></g>
-  <rect x="102" y="143" width="12" height="12" rx="2" fill="#d1f568"/>
-  <circle cx="535" cy="294" r="5" fill="#355bd7"/>
-</svg>
-
-          <div class="art-caption"><span>SMALL MOMENTS. BIG STORY.</span><span aria-hidden="true">01 — ∞</span></div>
+        <div class="archive-controls" hidden>
+          <span class="archive-label">MOMENT ARCHIVE</span>
+          <button type="button" data-step="-1" aria-label="이전 장면">←</button>
+          <output class="scene-count" aria-label="현재 장면">01 / 02<span class="sr-only"> 창가에 머문 아침</span></output>
+          <button type="button" data-step="1" aria-label="다음 장면">→</button>
         </div>
-      </div>
-      <div class="hero-bottom">
-        <span>기록하려 애쓰지 않아도, 이야기는 남으니까.</span>
       </div>
     </section>
-    <div class="brand-strip" aria-hidden="true">
-      <span>LIVE NATURALLY</span><span class="strip-spark">✳</span>
-      <span>LET TIME TELL</span><span class="strip-spark">✳</span>
-      <span>STAY YOURSELF</span><span class="strip-spark">✳</span>
-      <span>BIG + STORY</span>
+    <div class="brand-band" aria-hidden="true">
+      <div><span>SMALL MOMENTS</span><b>✳</b><span>BIG STORY</span><b>✳</b><span>LAYER BY LAYER</span><b>✳</b><span>SMALL MOMENTS</span></div>
     </div>
-    <section class="philosophy section-wrap section-space" id="philosophy"
-      aria-labelledby="philosophy-title">
-      <div class="section-heading">
-        <p class="eyebrow"><span class="section-number">01</span> OUR PHILOSOPHY</p>
-        <span class="section-aside">우리가 바라보는 일상</span>
-      </div>
-      <div class="philosophy-grid">
-        <div class="philosophy-copy">
-          <h2 id="philosophy-title">매일의 선택이,<br>나라는 <span>이야기로.</span></h2>
-          <p class="intro-text">매일 고르는 것에는<br>각자의 취향과 생각이 담겨 있습니다.</p>
-          <p>작은 선택들이 쌓여 각자의 이야기가 됩니다.</p>
-        </div>
-        <figure class="philosophy-figure">
-          <svg class="moment-illustration" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" role="img" aria-labelledby="moments-art-title">
-  <title id="moments-art-title">작은 장면이 서로 이어져 만드는 나의 이야기</title>
-  <defs><pattern id="moments-grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#355bd7" stroke-opacity=".07"/></pattern></defs>
-  <rect width="560" height="400" rx="28" fill="#e9eef7"/>
-  <rect width="560" height="400" rx="28" fill="url(#moments-grid)"/>
-  <path d="M92 257C130 120 373 89 474 214" fill="none" stroke="#355bd7" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round"/>
-  <g transform="rotate(-10 126 231)"><rect x="52" y="146" width="148" height="170" rx="22" fill="#f5f7fa" stroke="#1f2933" stroke-width="2"/><circle cx="115" cy="215" r="37" fill="#355bd7"/><circle cx="142" cy="215" r="25" fill="#d1f568"/><path d="M77 279h61" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/></g>
-  <g transform="rotate(3 285 194)"><rect x="201" y="86" width="168" height="214" rx="24" fill="#355bd7" stroke="#1f2933" stroke-width="2"/><g fill="none" stroke="#d1f568" stroke-width="2.7"><circle cx="285" cy="184" r="49"/><circle cx="285" cy="184" r="32"/><circle cx="285" cy="184" r="15"/></g><path d="M231 261h68" stroke="#f5f7fa" stroke-width="3" stroke-linecap="round"/></g>
-  <g transform="rotate(11 433 246)"><rect x="363" y="164" width="142" height="165" rx="22" fill="#d1f568" stroke="#1f2933" stroke-width="2"/><g fill="none" stroke="#355bd7" stroke-width="4" stroke-linecap="round"><path d="M434 198v72m-36-36h72m-62-26 52 52m0-52-52 52"/></g><path d="M388 301h45" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/></g>
-  <rect x="445" y="102" width="12" height="12" rx="2" fill="#355bd7"/>
-  <circle cx="102" cy="101" r="6" fill="#d1f568"/>
-</svg>
-
+    <section id="philosophy" class="philosophy" aria-labelledby="philosophy-title">
+      <div class="story-track">
+        <div class="story-page">
+          <div class="story-heading wrap">
+          <div class="chapter"><span>01</span> OUR PHILOSOPHY</div>
+          <div class="editorial-row">
+            <h2 id="philosophy-title">매일의 선택이,<br>나라는 <em>이야기로.</em></h2>
+            <div class="prose"><p>매일 고르는 것에는 각자의 취향과 생각이 담겨 있습니다.</p>
+              <p>작은 선택들이 쌓여 각자의 이야기가 됩니다.</p></div>
+          </div>
+          </div>
+          <figure class="story-frame">
+          <div class="story-board">
+            <div class="story-mat" aria-hidden="true"></div>
+            <div class="story-print story-window">
+              <img src="./assets/images/archive-window.webp" width="1122" height="1402" alt="창가의 아침빛과 물잔">
+            </div>
+            <figure class="story-print story-street">
+              <img src="./assets/images/archive-street.webp" loading="lazy" width="1536" height="1024" alt="비 갠 골목에 남은 발걸음">
+            </figure>
+            <div class="story-imprint" aria-hidden="true">bixtory<span>.</span></div>
+          </div>
           <figcaption>
-            <span class="caption-dot" aria-hidden="true"></span>
-            <span>작은 순간도, 쌓이면 달라지니까.</span>
+            <span class="story-caption">한 장면씩, 나답게.</span>
+            <span class="story-ticks" aria-hidden="true"><i></i><i></i><i></i></span>
+          </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section id="experience" class="experience darkroom" aria-labelledby="experience-title">
+      <div class="darkroom-intro">
+        <div class="chapter"><span>02</span> FEEL THE IDEA</div>
+        <h2 id="experience-title">흔적은,<br><em>자연스럽게.</em></h2>
+        <p id="experience-help">창가를 쓸어 보세요.<br>지나간 자리에 빗방울과 빛이 드러납니다.</p>
+        <p class="key-help">키보드는 사진에 초점을 두고 방향키로 움직이세요.</p>
+        <div class="experience-controls">
+          <button id="motion-toggle" type="button" aria-pressed="false">움직임 멈추기</button>
+          <button id="clear-scene" type="button">흔적 비우기 ↺</button>
+        </div>
+        <p id="scene-status" role="status"></p>
+      </div>
+      <figure class="darkroom-print">
+        <div id="experience-surface" tabindex="0" role="group" aria-label="창가 사진에 흔적 남기기"
+          aria-describedby="experience-help" aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight">
+          <img class="fallback-photo" src="./assets/images/archive-window.webp" alt="빗방울 맺힌 창과 창가의 물잔">
+          <canvas id="sedimentCanvas" class="print-surface" aria-hidden="true"></canvas>
+          <span class="brush-cursor" aria-hidden="true"></span>
+        </div>
+        <figcaption><span>FIG. 01</span> 창가에 머문 아침</figcaption>
+      </figure>
+    </section>
+    <section class="section principles" id="principles" aria-labelledby="principles-title">
+      <div class="principles-inner">
+        <div class="principle-copy">
+          <div class="chapter"><span>03</span> OUR PRINCIPLES</div>
+          <h2 id="principles-title">오래 남을 것을<br><em>선택합니다.</em></h2>
+          <div class="principle-list">
+            <details name="principle" data-view="original"><summary><small>NATURAL</small>자연스러움</summary>
+              <p>평소의 행동 안에서 자연스럽게 쓸 수 있는 기술을 만듭니다.</p></details>
+            <details name="principle" open data-view="compare"><summary><small>TIME</small>시간의 가치</summary>
+              <p>시간이 지난 뒤에도 의미가 남는 것을 선택합니다.</p></details>
+            <details name="principle" data-view="record"><summary><small>QUIET</small>일상의 흐름</summary>
+              <p>하던 일에 집중할 수 있도록 불필요한 개입을 줄입니다.</p></details>
+            <details name="principle" data-view="marks"><summary><small>MOMENTS</small>실제 경험</summary>
+              <p>사용자가 실제로 겪은 순간을 중요하게 생각합니다.</p></details>
+          </div>
+        </div>
+        <figure class="proof-print">
+          <div class="paper-image">
+            <img class="fallback-photo" src="./assets/images/archive-window.webp" alt="창가 사진의 인화 상태">
+            <canvas class="proof-surface print-surface" aria-hidden="true"></canvas>
+          </div>
+          <figcaption>
+            <span class="proof-caption">처음의 창가</span>
+            <label class="proof-compare" hidden>원본 비율
+              <input type="range" min="0" max="100" value="50">
+            </label>
           </figcaption>
         </figure>
       </div>
     </section>
-
-    <section class="experience" id="experience"
-      aria-labelledby="experience-title">
-      <div class="section-wrap section-space">
-        <div class="section-heading">
-          <p class="eyebrow"><span class="section-number">02</span> FEEL THE IDEA</p>
-          <span class="live-label"><span class="status-dot"></span> 작은 체험</span>
-        </div>
-        <div class="experience-heading">
-          <h2 id="experience-title">흔적은,<br><span>자연스럽게.</span></h2>
-          <div class="experience-intro">
-            <p>움직임이 쌓여 하나의 장면이 됩니다.</p>
-            <div class="experience-controls">
-              <button id="motion-toggle" type="button" aria-pressed="false">
-                움직임 멈추기 <span aria-hidden="true">Ⅱ</span>
-              </button>
-              <button id="clear-scene" type="button">
-                장면 비우기 <span aria-hidden="true">↺</span>
-              </button>
-            </div>
+    <section id="trust" class="trust" aria-labelledby="trust-title">
+      <div class="promise-layout">
+        <figure class="final-print">
+          <div class="paper-image">
+            <img class="fallback-photo" src="./assets/images/archive-window.webp" alt="창가에 남긴 흔적을 담은 최종 인화">
+            <canvas class="final-surface print-surface" aria-hidden="true"></canvas>
           </div>
-        </div>
-        <div class="experience-surface" id="experience-surface" tabindex="0"
-          role="group" aria-label="움직임으로 만드는 장면"
-          aria-describedby="experience-help"
-          aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight">
-          <canvas id="sedimentCanvas" aria-hidden="true"></canvas>
-          <div class="surface-prompt" aria-hidden="true">
-            <span class="prompt-symbol">✳</span>
-            <span>당신의 움직임을 남겨보세요.</span>
-          </div>
-          <span class="surface-corner" aria-hidden="true">YOUR EVERYDAY, LAYER BY LAYER.</span>
-          <span class="surface-index" aria-hidden="true">∞</span>
-        </div>
-        <div class="experience-caption">
-          <p id="experience-help">마우스를 움직이거나 화면을 터치해 보세요.
-            키보드는 체험 영역에서 방향키를 사용하세요.</p>
-          <p id="scene-status" role="status" aria-live="polite"></p>
-        </div>
-      </div>
-    </section>
-
-    <section class="principles section-wrap section-space" id="principles"
-      aria-labelledby="principles-title">
-      <div class="section-heading">
-        <p class="eyebrow"><span class="section-number">03</span> OUR PRINCIPLES</p>
-      </div>
-      <div class="principles-heading">
-        <h2 id="principles-title">오래 남을 것을<br>선택합니다<span class="title-dot">.</span></h2>
-      </div>
-      <div class="principles-grid">
-        <article class="principle">
-          <div class="principle-top"><span>01 / NATURAL</span>
-            <svg viewBox="0 0 64 64" aria-hidden="true">
-              <path d="M32 54V29M32 40C12 41 10 27 10 15c16 0 25 5 22 25Z
-                M32 31c0-15 10-22 24-22 0 17-8 25-24 22Z"/>
-            </svg>
-          </div>
-          <h3>자연스러움</h3>
-          <p>평소의 행동 안에서 자연스럽게 쓸 수 있는 기술을 만듭니다.</p>
-        </article>
-        <article class="principle">
-          <div class="principle-top"><span>02 / TIME</span>
-            <svg viewBox="0 0 64 64" aria-hidden="true">
-              <path d="M16 8h32M16 56h32M20 8c0 13 3 17 12 24
-                9-7 12-11 12-24M20 56c0-13 3-17 12-24
-                9 7 12 11 12 24M24 48h16"/>
-            </svg>
-          </div>
-          <h3>시간의 가치</h3>
-          <p>시간이 지난 뒤에도 의미가 남는 것을 선택합니다.</p>
-        </article>
-        <article class="principle">
-          <div class="principle-top"><span>03 / QUIET</span>
-            <svg viewBox="0 0 64 64" aria-hidden="true">
-              <circle cx="32" cy="32" r="23"/><path d="M21 32h22"/>
-            </svg>
-          </div>
-          <h3>일상의 흐름</h3>
-          <p>하던 일에 집중할 수 있도록 불필요한 개입을 줄입니다.</p>
-        </article>
-        <article class="principle">
-          <div class="principle-top"><span>04 / MOMENTS</span>
-            <svg viewBox="0 0 64 64" aria-hidden="true">
-              <path d="M10 23V10h13M41 10h13v13M54 41v13H41M23 54H10V41"/>
-              <circle cx="32" cy="32" r="9"/>
-            </svg>
-          </div>
-          <h3>실제 경험</h3>
-          <p>사용자가 실제로 겪은 순간을 중요하게 생각합니다.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="trust section-wrap" id="trust" aria-labelledby="trust-title">
-      <div class="trust-grid">
-        <div class="trust-copy">
-          <p class="eyebrow"><span class="section-number">04</span> BUILT ON TRUST</p>
+          <figcaption><span>FIG. 01</span> 한 장면씩, 나답게.</figcaption>
+        </figure>
+        <div class="promise-copy">
+          <div class="chapter"><span>04</span> BUILT ON TRUST</div>
           <h2 id="trust-title">기술은 투명하게.<br>경험은 조용하게.</h2>
-          <p>사용자의 데이터를 다루는 기준입니다.</p>
-          <ul class="trust-promises">
-            <li><span class="promise-square" aria-hidden="true"></span> 우리는 사용자를 감시하지 않습니다.</li>
-            <li><span class="promise-square" aria-hidden="true"></span>
-              데이터는 사용자의 ‘시간’에 속합니다.</li>
-            <li><span class="promise-square" aria-hidden="true"></span>
-              수집은 최소화하고, 보존과 해석의 책임을 집니다.</li>
-          </ul>
-        </div>
-        <div class="trust-visual">
-          <svg class="trust-illustration" viewBox="40 70 420 400"
-            role="img" aria-labelledby="trust-art-title">
-            <title id="trust-art-title">사용자의 시간을 지키는 약속</title>
-            <circle cx="250" cy="263" r="172" fill="none"
-              stroke="#355bd7" stroke-opacity=".2"/>
-            <circle cx="250" cy="263" r="132" fill="#d1f568"/>
-            <g transform="rotate(10 272 273)">
-              <rect x="166" y="132" width="216" height="282" rx="18"
-                fill="#b7cbf1" stroke="#1f2933" stroke-width="2"/>
-            </g>
-            <g transform="rotate(-9 238 255)">
-              <rect x="128" y="104" width="220" height="300" rx="18"
-                fill="#f5f7fa" stroke="#1f2933" stroke-width="2"/>
-              <path d="M153 134h68m-68 10h42" stroke="#52606d"
-                stroke-width="2"/>
-              <circle cx="322" cy="138" r="6" fill="#355bd7"/>
-              <path d="m238 176 63 23v49c0 44-63 78-63 78
-                s-63-34-63-78v-49Z" fill="#355bd7"/>
-              <circle cx="238" cy="236" r="17" fill="#d1f568"/>
-              <path d="m230 247-5 29h26l-5-29Z" fill="#d1f568"/>
-              <path d="M153 354h105m-105 16h75" stroke="#355bd7"
-                stroke-width="2"/>
-              <path d="m298 353 9 9 17-21" fill="none" stroke="#355bd7"
-                stroke-width="3"/>
-            </g>
-            <g fill="none" stroke="#d1f568" stroke-width="2">
-              <path d="M95 76v34m-17-17h34M408 365v26m-13-13h26"/>
-            </g>
-            <circle cx="419" cy="139" r="8" fill="#d1f568"/>
-            <circle cx="91" cy="405" r="4" fill="#f5f7fa"/>
-          </svg>
-          <span class="trust-caption">YOUR TIME. YOUR STORY.</span>
+          <ul><li>우리는 사용자를 감시하지 않습니다.</li>
+            <li>데이터는 사용자의 ‘시간’에 속합니다.</li>
+            <li>수집은 최소화하고, 보존과 해석의 책임을 집니다.</li></ul>
         </div>
       </div>
     </section>
-
   </main>
-  <footer class="site-footer">
-    <div class="section-wrap">
-      <div class="footer-top">
-        <p class="eyebrow">THE BIXTORY MANIFESTO</p>
-        <a href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
-      </div>
-      <p class="footer-statement">커지지 않아도 됩니다.<br>
-        대신, <span>오래 남아야 합니다.</span></p>
-      <div class="footer-bottom">
-        <a class="footer-wordmark" href="#top" aria-label="Bixtory 처음으로">
-          bixtory<span aria-hidden="true">↗</span>
-        </a>
-        <div><p>작은 일상이, 큰 이야기가 되도록.</p>
-          <p class="copyright">© 2026 Bixtory.</p></div>
-      </div>
-    </div>
+  <footer class="wrap" id="closing">
+    <div class="footer-message"><p>커지지 않아도 됩니다.<br>대신, 오래 남아야 합니다.</p>
+      <a href="#top">맨 위로 <span aria-hidden="true">↑</span></a></div>
+    <div class="footer-base"><span class="footer-logo">bixtory<span>.</span></span><small>© 2026 Bixtory.</small></div>
   </footer>
+  </div>
 </body>
 </html>

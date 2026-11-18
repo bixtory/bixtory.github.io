@@ -1,0 +1,165 @@
+/* 한 인화지의 위치와 내용만 바뀌도록 본문과 사진을 같은 펼침면에 둔다. */
+.book-ready, .book-ready body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+.book-ready body { height: 100dvh; display: flex; flex-direction: column; }
+.book-ready .site-header { position: relative; flex: none; }
+.book-ready .site-header::after { display: none; }
+.book-ready nav a[aria-current]:not(.nav-action) { color: var(--blue); }
+.book-ready nav .nav-action[aria-current] { background-color: var(--blue); }
+.book-ready .book-stage {
+  --ground: var(--paper); --art-ground: #e8edf5; --letter: var(--ink);
+  --sheet: translate(-12%, 6%) rotate(-7deg) scale(.68);
+  --street: translate(12%, -5%) rotate(7deg) scale(.65);
+  --edge: clamp(8px,.9vw,20px);
+  position: relative; isolation: isolate; flex: 1; min-height: 0;
+  display: grid; grid-template: minmax(0,1fr) / minmax(0, .84fr) minmax(0, 1.16fr);
+  background: var(--ground); color: var(--letter);
+  overflow: hidden; overflow: clip;
+}
+.book-stage[data-page="top"] { --art-ground: var(--paper); --sheet: translate(0,-5%) rotate(-6deg) scale(.72); }
+.book-stage[data-page="philosophy"] { --art-ground: var(--blue); }
+.book-stage[data-page="experience"] {
+  --ground: #172130; --art-ground: #172130; --letter: var(--paper);
+  --sheet: rotate(0deg) scale(1); --edge: 0px;
+}
+.book-stage[data-page="principles"] {
+  --art-ground: #e1e7f0; --sheet: rotate(0deg) scale(.89);
+}
+.book-stage[data-page="trust"] {
+  --ground: var(--blue); --art-ground: var(--blue); --letter: var(--paper);
+  --sheet: rotate(-3deg) scale(.87);
+}
+.book-stage[data-page="closing"] {
+  --ground: var(--ink); --art-ground: var(--ink); --letter: var(--paper);
+  --sheet: rotate(5deg) scale(.60);
+}
+.book-ready main { position: relative; min-height: 0; grid-area: 1 / 1; }
+.book-ready .book-page {
+  display: flex; flex-direction: column; justify-content: safe center;
+  position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; margin: 0;
+  padding: clamp(22px,4.5vh,78px) clamp(24px,4.6vw,125px);
+  overflow: auto; overscroll-behavior: contain; scrollbar-width: thin;
+  color: var(--ink); background: var(--paper); visibility: hidden; opacity: 0; outline: none;
+}
+.book-ready #closing { position: relative; grid-area: 1 / 1; }
+.book-ready .book-page.is-current { visibility: visible; opacity: 1; }
+.book-ready #experience { color: var(--paper); background: #172130; }
+.book-ready #trust { color: var(--paper); background: var(--blue); }
+.book-ready #closing { color: var(--paper); background: var(--ink); }
+.book-ready .book-stage.is-turning .book-page { visibility: hidden; opacity: 0; }
+.book-ready .book-stage.is-turning .book-page.is-readable { visibility: visible; opacity: 1; }
+.book-stage.is-turning #experience :is(#experience-help,.key-help,.experience-controls,#scene-status) { visibility: hidden; }
+.book-ready :is(.story-frame,.proof-print,.final-print) { display: none; }
+.book-ready :is(.story-heading,.principles-inner,.promise-layout,.darkroom-intro) {
+  display: block; width: 100%; margin: 0; padding: 0; align-self: auto;
+}
+.book-ready .story-page { background: transparent; }
+.book-ready .editorial-row { display: block; }
+.book-ready .prose { margin-top: 24px; }
+.book-ready .hero-copy { padding: 0; }
+.book-ready h1 { font-size: clamp(54px,6.5vw,145px); }
+.book-ready h2 { font-size: clamp(38px,4vw,95px); }
+.book-ready .footer-message { display: block; border-color: #ffffff40; padding-block: 0 2.5em; }
+.book-ready .footer-message p { font-size: clamp(30px,3vw,72px); }
+.book-ready .footer-message a { display: inline-block; padding: 22px 0 0; color: var(--lime); }
+.book-ready .footer-base { align-items: end; flex-wrap: wrap; }
+.book-ready .footer-base small { color: #c6cfd9; }
+.book-ready .footer-logo span { color: var(--lime); }
+
+.book-art {
+  grid-area: 1 / 2; position: relative; min-width: 0; min-height: 0;
+  container-type: size;
+  display: grid; place-items: center; overflow: hidden; isolation: isolate;
+  background-color: var(--art-ground);
+}
+.book-art::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .3;
+  background: radial-gradient(#7384a2 1px,transparent 1px) center / 18px 18px;
+}
+.book-art .archive { pointer-events: none; position: absolute; inset: 0; width: 100%; display: grid; place-items: center; }
+.book-art .archive-stage { display: contents; }
+.book-art .archive-stage::before { display: none; }
+.book-art .album { width: 88%; height: 78%; aspect-ratio: auto; transform: var(--sheet); }
+.book-stage[data-cover="window"] .album, .book-stage[data-page="top"] .album { pointer-events: auto; }
+.book-art .archive-controls {
+  position: absolute; bottom: 9%; width: 88%; margin: 0; opacity: 0; pointer-events: none;
+}
+[data-page="top"] .archive-controls { opacity: 1; pointer-events: auto; }
+.book-art :is(.seal,.back-print,.lime-sheet) { opacity: 0; pointer-events: none; }
+[data-page="top"] :is(.seal,.back-print,.lime-sheet) { opacity: 1; }
+.book-art .print-head { height: 0; opacity: 0; overflow: hidden; }
+[data-page="top"] .print-head { height: clamp(22px,4cqh,60px); opacity: 1; }
+.book-art .photo { position: absolute; inset: 0; opacity: 0; filter: grayscale(1); }
+[data-page="top"] .photo { opacity: 1; filter: grayscale(0); }
+[data-page="philosophy"] .photo { opacity: 1; }
+.book-art .photo img { position: absolute; inset: 0; }
+.book-art .photo img:first-child, .book-art .story-street .fallback-photo { object-position: 50% 62%; }
+.book-art .darkroom-print > .photo { position: relative; grid-area: 2 / 1; }
+[data-cover="street"] .darkroom-print > .photo { opacity: 1; }
+.book-art .darkroom-print > #experience-surface { grid-area: 2 / 1; }
+.book-art .darkroom-print > figcaption { grid-area: 3 / 1; }
+.book-art .photo::after { mix-blend-mode: color; }
+.book-art .print-head, .book-art .print-title { color: var(--ink); }
+.book-art .print figcaption .print-title { font: 700 clamp(14px,1.15vw,22px)/1.3 Inter,"Noto Sans KR",sans-serif; }
+.book-art .brand-band { position: absolute; inset: auto 0 0; opacity: 0; pointer-events: none; }
+[data-page="top"] .brand-band { opacity: 1; }
+.book-art .brand-band > div { width: max(100%, 680px); }
+.book-art .brand-band span { white-space: nowrap; }
+.book-art .story-street {
+  position: absolute; inset: auto; width: 88%; height: 78%;
+  min-height: 0; padding: var(--edge); overflow: hidden;
+  background: var(--paper); box-shadow: 0 15px 32px #111a3540;
+}
+.book-art .darkroom-print {
+  display: grid; grid-template-rows: auto minmax(0,1fr) clamp(38px,5vh,64px);
+  padding: var(--edge); min-height: 0; background: var(--paper); color: var(--ink);
+}
+.book-art .story-street { opacity: 0; transform: rotate(-4deg) scale(.58); }
+[data-page="philosophy"] .story-street { opacity: 1; transform: var(--street); }
+
+/* 골목을 앞장으로 골랐으면 뒷장의 창가와 체험 캔버스가 같은 인화지를 계속 사용한다. */
+[data-cover="street"] .story-street { display: grid; grid-template-rows: minmax(0,1fr) clamp(38px,5vh,64px); }
+[data-cover="street"]:not([data-page="top"],[data-page="philosophy"]) .story-street {
+  opacity: 1; transform: var(--sheet);
+}
+[data-cover="street"]:not([data-page="top"],[data-page="philosophy"]) .album {
+  opacity: 0; transform: translate(-85%,12%) rotate(-16deg) scale(.66);
+}
+.book-art #experience-surface { min-height: 0; }
+.book-art #sedimentCanvas, .book-art .proof-surface, .book-art .final-surface { opacity: 0; }
+[data-page="experience"] #sedimentCanvas, [data-page="principles"] .proof-surface,
+:is([data-page="trust"],[data-page="closing"]) .final-surface { opacity: 1; }
+.book-art .print figcaption, .book-art .story-street figcaption { display: flex; align-items: center; justify-content: space-between; height: auto; padding: 2px 3%; color: var(--ink); background: var(--paper); border: 0; }
+[data-page="experience"] .book-art .scene-caption { background: #172130; color: var(--paper); }
+.book-art .cover-caption { visibility: hidden; }
+:is([data-caption="top"],[data-caption="philosophy"]) .book-art .cover-caption { visibility: visible; }
+:is([data-caption="top"],[data-caption="philosophy"]) .darkroom-print .scene-caption { visibility: hidden; }
+.book-art .sheet-title, .book-art .proof-caption { font-family: inherit; font-size: clamp(12px,.95vw,19px); font-weight: 650; }
+.book-art .proof-caption, .book-art .proof-compare { display: none; }
+[data-caption="principles"] .sheet-title { display: none; }
+[data-caption="principles"] .proof-caption { display: inline; }
+[data-caption="principles"] .proof-compare:not([hidden]) { display: flex; }
+.book-art .brush-cursor { z-index: 1; }
+@media (max-width: 760px) {
+  .book-ready .book-stage { grid-template: minmax(0,1.15fr) minmax(0,1fr) / minmax(0,1fr); }
+  .book-art { grid-area: 2 / 1; }
+  .book-ready .book-page { padding: 16px 6%; }
+  .book-ready h1 { font-size: clamp(40px, min(11vw,7vh),66px); margin: 12px 0; }
+  .book-ready h2 { font-size: clamp(29px,min(8.7vw,5.6vh),48px); margin: 10px 0; }
+  .book-ready .prose { margin-top: 10px; }
+  .book-ready .chapter, .book-ready .kicker { font-size: 10px; }
+  .book-ready .experience-controls { margin: 4px 0 0; }
+  .book-ready .button-primary { margin-top: 10px; }
+  .book-ready details summary { padding: 7px 0; font-size: 17px; }
+  .book-ready details p { padding: 0 0 8px; font-size: 14px; }
+  .book-ready .trust li { padding: 7px 0; }
+  .book-art .archive-controls { bottom: 10%; }
+  .book-art .brand-band > div { padding: 6px 12px; }
+  .book-art .album, .book-art .story-street { width: 90%; height: 84%; }
+  .book-art .darkroom-print { grid-template-rows: auto minmax(0,1fr) 36px; }
+  [data-cover="street"] .story-street { grid-template-rows: minmax(0,1fr) 36px; }
+  .book-art .proof-compare input { width: 65px; }
+  .book-art figcaption { gap: 5px; font-size: 11px; }
+  [data-caption="principles"] figcaption > span:first-child { display: none; }
+  .book-ready .footer-message { padding-bottom: 14px; }
+  .book-ready .footer-base { padding-block: 12px 0; }
+}
