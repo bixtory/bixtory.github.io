@@ -3,186 +3,74 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f7fa">
-  <meta name="description" content="디지털 위에 사람의 일상이 자연스럽게 쌓여, 시간이 지나서 의미가 커지는 브랜드. Bixtory.">
+  <meta name="theme-color" content="#0c1328">
+  <meta name="description" content="빅스토리는 평소의 흐름에 자연스럽게 어울리는 기술을 만듭니다. 매일의 선택이 쌓여 드러나는 취향과 변화를 다시 살필 수 있도록 돕습니다.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Bixtory — 시간이 쌓이는 기술">
-  <meta property="og:description" content="작은 일상이 쌓여, 당신만의 큰 이야기가 되도록.">
+  <meta property="og:title" content="Bixtory | 살다 보면, 이야기는 쌓입니다">
+  <meta property="og:description" content="매일의 선택은 시간이 지나 취향과 변화로 읽힙니다. 빅스토리는 그 순간을 다시 살필 수 있게 돕는 기술을 만듭니다.">
   <meta property="og:url" content="https://bixtory.com/">
-  <title>Bixtory — 시간이 쌓이는 기술</title>
-  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <title>Bixtory | 살다 보면, 이야기는 쌓입니다</title>
   <link rel="canonical" href="https://bixtory.com/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Noto+Sans+KR:wght@400;600;700;800;900&amp;display=swap"
-    rel="stylesheet" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="./assets/css/main.css">
-  <link rel="stylesheet" href="./assets/css/book.css">
-  <script src="./assets/js/main.js" defer></script>
-  <script src="./assets/js/book.js" defer></script>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/css/landing.css">
+  <script src="./assets/js/landing.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">본문 바로가기</a>
+<body id="top">
+  <a href="#main" class="skip-link">본문 바로가기</a>
   <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="wordmark" href="#top" aria-label="Bixtory 처음으로">
-        <img src="./assets/favicon.svg" alt="" width="31" height="31">bixtory
+    <div class="frame header-inner">
+      <a class="wordmark" href="#top" aria-label="Bixtory 메인">
+        <img src="./assets/favicon.svg" width="35" height="35" alt="">bixtory
       </a>
-      <button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false">
-        <span class="menu-label">메뉴</span><span class="menu-icon" aria-hidden="true"></span>
-      </button>
-      <nav id="site-navigation" aria-label="주 메뉴">
-        <a href="#philosophy">우리의 생각</a>
-        <a href="#principles">선택의 기준</a>
-        <a href="#trust">지키는 약속</a>
-        <a class="nav-action" href="#experience">직접 느껴보기</a>
-      </nav>
+      <a class="trust-link" href="#trust">지키는 약속</a>
     </div>
   </header>
-  <div class="book-stage">
-  <main id="main">
-    <section id="top" class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="kicker"><span class="stack-symbol" aria-hidden="true"></span> BIG + STORY</p>
-        <h1 id="hero-title">시간이<br>쌓이는 기술<span class="period">.</span></h1>
-        <p class="hero-description">디지털 위에 사람의 일상이 자연스럽게 쌓여,<br>시간이 지나서 의미가 커지는 브랜드.</p>
-        <a class="button-primary" href="#philosophy">브랜드 이야기 <span aria-hidden="true">↓</span></a>
-      </div>
-      <div class="archive" role="region" aria-label="일상의 장면 아카이브">
-        <div class="archive-stage">
-          <div class="album">
-            <div class="back-print" aria-hidden="true"></div>
-            <div class="lime-sheet" aria-hidden="true"></div>
-            <figure class="print">
-              <div class="print-head"><span>BIXTORY ARCHIVE</span><span class="registration" aria-hidden="true">⊕</span></div>
-              <div class="photo">
-                <img src="./assets/images/archive-window.webp" width="1122" height="1402"
-                  alt="빗방울 맺힌 창가에 놓인 물잔" fetchpriority="high">
-                <img src="./assets/images/archive-street.webp" width="1536" height="1024"
-                  alt="비가 그친 골목의 젖은 길을 걷는 사람" hidden>
-              </div>
-              <figcaption><span class="print-number">FIG. 01</span><span class="print-title">창가에 머문 아침</span></figcaption>
-            </figure>
-            <div class="seal" aria-hidden="true"><span></span><i></i></div>
-          </div>
+
+  <main id="main" tabindex="-1">
+    <section class="opening" id="philosophy" aria-labelledby="title">
+      <div class="opening-inner frame">
+        <div class="intro">
+          <h1 id="title">살다 보면,<br><span class="headline-accent">이야기는</span><br class="title-wrap"> 쌓입니다<span class="period">.</span></h1>
+          <p>매일의 선택에는 취향이 담깁니다.
+            시간이 지나 돌아보면 좋아해 온 것과 달라진 모습이 보입니다.</p>
+          <p>빅스토리는 평소의 흐름 속에서 쓰이고,
+            쌓인 순간을 다시 살필 수 있는 기술을 만듭니다.</p>
         </div>
-        <div class="archive-controls" hidden>
-          <span class="archive-label">MOMENT ARCHIVE</span>
-          <button type="button" data-step="-1" aria-label="이전 장면">←</button>
-          <output class="scene-count" aria-label="현재 장면">01 / 02<span class="sr-only"> 창가에 머문 아침</span></output>
-          <button type="button" data-step="1" aria-label="다음 장면">→</button>
+        <div class="brand-art" aria-hidden="true">
+          <canvas></canvas>
         </div>
       </div>
     </section>
-    <div class="brand-band" aria-hidden="true">
-      <div><span>SMALL MOMENTS</span><b>✳</b><span>BIG STORY</span><b>✳</b><span>LAYER BY LAYER</span><b>✳</b><span>SMALL MOMENTS</span></div>
-    </div>
-    <section id="philosophy" class="philosophy" aria-labelledby="philosophy-title">
-      <div class="story-track">
-        <div class="story-page">
-          <div class="story-heading wrap">
-          <div class="chapter"><span>01</span> OUR PHILOSOPHY</div>
-          <div class="editorial-row">
-            <h2 id="philosophy-title">매일의 선택이,<br>나라는 <em>이야기로.</em></h2>
-            <div class="prose"><p>매일 고르는 것에는 각자의 취향과 생각이 담겨 있습니다.</p>
-              <p>작은 선택들이 쌓여 각자의 이야기가 됩니다.</p></div>
-          </div>
-          </div>
-          <figure class="story-frame">
-          <div class="story-board">
-            <div class="story-mat" aria-hidden="true"></div>
-            <div class="story-print story-window">
-              <img src="./assets/images/archive-window.webp" width="1122" height="1402" alt="창가의 아침빛과 물잔">
-            </div>
-            <figure class="story-print story-street">
-              <img src="./assets/images/archive-street.webp" loading="lazy" width="1536" height="1024" alt="비 갠 골목에 남은 발걸음">
-            </figure>
-            <div class="story-imprint" aria-hidden="true">bixtory<span>.</span></div>
-          </div>
-          <figcaption>
-            <span class="story-caption">한 장면씩, 나답게.</span>
-            <span class="story-ticks" aria-hidden="true"><i></i><i></i><i></i></span>
-          </figcaption>
-          </figure>
-        </div>
+
+    <section class="approach frame" id="experience" aria-labelledby="approach-title">
+      <h2 id="approach-title">시간이 지나야<br>보이는 것들<span class="period">.</span></h2>
+      <div class="approach-copy" id="principles">
+        <p>예전엔 어떤 문장을 다시 읽었고, 지금은 어떤 질문에 오래 머무는지.
+          서로 떨어져 있던 순간을 나란히 놓으면 그동안 달라진 시선이 보입니다.</p>
+        <p>빅스토리는 하던 일을 멈추지 않고 쓸 수 있는지 살핍니다.
+          시간이 지나 다시 봤을 때, 그때의 선택과 상황을 함께 떠올릴 수 있도록 만듭니다.</p>
       </div>
     </section>
-    <section id="experience" class="experience darkroom" aria-labelledby="experience-title">
-      <div class="darkroom-intro">
-        <div class="chapter"><span>02</span> FEEL THE IDEA</div>
-        <h2 id="experience-title">흔적은,<br><em>자연스럽게.</em></h2>
-        <p id="experience-help">창가를 쓸어 보세요.<br>지나간 자리에 빗방울과 빛이 드러납니다.</p>
-        <p class="key-help">키보드는 사진에 초점을 두고 방향키로 움직이세요.</p>
-        <div class="experience-controls">
-          <button id="motion-toggle" type="button" aria-pressed="false">움직임 멈추기</button>
-          <button id="clear-scene" type="button">흔적 비우기 ↺</button>
+
+    <section class="promise" id="trust" aria-labelledby="trust-title">
+      <div class="frame promise-inner">
+        <div>
+          <p class="promise-label">지키는 약속</p>
+          <h2 id="trust-title">데이터에 담긴 건<br>사람의 시간입니다<span>.</span></h2>
         </div>
-        <p id="scene-status" role="status"></p>
-      </div>
-      <figure class="darkroom-print">
-        <div id="experience-surface" tabindex="0" role="group" aria-label="창가 사진에 흔적 남기기"
-          aria-describedby="experience-help" aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight">
-          <img class="fallback-photo" src="./assets/images/archive-window.webp" alt="빗방울 맺힌 창과 창가의 물잔">
-          <canvas id="sedimentCanvas" class="print-surface" aria-hidden="true"></canvas>
-          <span class="brush-cursor" aria-hidden="true"></span>
-        </div>
-        <figcaption><span>FIG. 01</span> 창가에 머문 아침</figcaption>
-      </figure>
-    </section>
-    <section class="section principles" id="principles" aria-labelledby="principles-title">
-      <div class="principles-inner">
-        <div class="principle-copy">
-          <div class="chapter"><span>03</span> OUR PRINCIPLES</div>
-          <h2 id="principles-title">오래 남을 것을<br><em>선택합니다.</em></h2>
-          <div class="principle-list">
-            <details name="principle" data-view="original"><summary><small>NATURAL</small>자연스러움</summary>
-              <p>평소의 행동 안에서 자연스럽게 쓸 수 있는 기술을 만듭니다.</p></details>
-            <details name="principle" open data-view="compare"><summary><small>TIME</small>시간의 가치</summary>
-              <p>시간이 지난 뒤에도 의미가 남는 것을 선택합니다.</p></details>
-            <details name="principle" data-view="record"><summary><small>QUIET</small>일상의 흐름</summary>
-              <p>하던 일에 집중할 수 있도록 불필요한 개입을 줄입니다.</p></details>
-            <details name="principle" data-view="marks"><summary><small>MOMENTS</small>실제 경험</summary>
-              <p>사용자가 실제로 겪은 순간을 중요하게 생각합니다.</p></details>
-          </div>
-        </div>
-        <figure class="proof-print">
-          <div class="paper-image">
-            <img class="fallback-photo" src="./assets/images/archive-window.webp" alt="창가 사진의 인화 상태">
-            <canvas class="proof-surface print-surface" aria-hidden="true"></canvas>
-          </div>
-          <figcaption>
-            <span class="proof-caption">처음의 창가</span>
-            <label class="proof-compare" hidden>원본 비율
-              <input type="range" min="0" max="100" value="50">
-            </label>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-    <section id="trust" class="trust" aria-labelledby="trust-title">
-      <div class="promise-layout">
-        <figure class="final-print">
-          <div class="paper-image">
-            <img class="fallback-photo" src="./assets/images/archive-window.webp" alt="창가에 남긴 흔적을 담은 최종 인화">
-            <canvas class="final-surface print-surface" aria-hidden="true"></canvas>
-          </div>
-          <figcaption><span>FIG. 01</span> 한 장면씩, 나답게.</figcaption>
-        </figure>
-        <div class="promise-copy">
-          <div class="chapter"><span>04</span> BUILT ON TRUST</div>
-          <h2 id="trust-title">기술은 투명하게.<br>경험은 조용하게.</h2>
-          <ul><li>우리는 사용자를 감시하지 않습니다.</li>
-            <li>데이터는 사용자의 ‘시간’에 속합니다.</li>
-            <li>수집은 최소화하고, 보존과 해석의 책임을 집니다.</li></ul>
-        </div>
+        <ul class="promise-list">
+          <li>우리는 사용자를 감시하지 않습니다.</li>
+          <li>데이터는 사용자의 시간에 속합니다.</li>
+          <li>수집을 최소화하고, 보존과 해석에 책임을 집니다.</li>
+        </ul>
       </div>
     </section>
   </main>
-  <footer class="wrap" id="closing">
-    <div class="footer-message"><p>커지지 않아도 됩니다.<br>대신, 오래 남아야 합니다.</p>
-      <a href="#top">맨 위로 <span aria-hidden="true">↑</span></a></div>
-    <div class="footer-base"><span class="footer-logo">bixtory<span>.</span></span><small>© 2026 Bixtory.</small></div>
+
+  <footer class="site-footer">
+    <div class="frame footer-inner">
+      <small>© 2026 Bixtory.</small>
+    </div>
   </footer>
-  </div>
 </body>
 </html>
